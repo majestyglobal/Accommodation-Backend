@@ -1,0 +1,2250 @@
+openapi: 3.0.0
+info:
+  title: Ashram Management API
+  description: API for managing ashrams and bookings
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:5000/api
+    description: Development server
+
+tags:
+  - name: Authentication
+    description: Admin authentication operations
+  - name: Ashrams
+    description: Ashram management operations
+  - name: Staffs
+    description: Staff management operations
+  - name: Room Categories
+    description: Room category management operations
+  - name: Rooms
+    description: Room management operations
+  - name: Registration
+    description: Visitor registration operations
+
+paths:
+  /auth/login:
+    post:
+      summary: Login
+      description: Authenticate user and get JWT token
+      tags: [Authentication]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - userName
+                - password
+                - userType
+              properties:
+                userName:
+                  type: string
+                  description: username
+                  example: "admin"
+                password:
+                  type: string
+                  description: password
+                  example: "password123"
+                userType:
+                  type: string
+                  enum: [admin, user, staff]
+                  example: "admin"
+      responses:
+        "200":
+          description: Successfully logged in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Logged in successfully"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+        "400":
+          description: Bad request - Missing or invalid credentials
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              example:
+                meta:
+                  displayMessage: "Missing credentials"
+                  statusCode: 400
+                  status: "failed"
+                data: {}
+        "401":
+          description: Unauthorized - Invalid credentials
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              example:
+                meta:
+                  displayMessage: "Invalid credentials"
+                  statusCode: 401
+                  status: "failed"
+                data: {}
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              example:
+                meta:
+                  displayMessage: "Login failed, Try again later"
+                  statusCode: 500
+                  status: "failed"
+                data: {}
+
+  /ashram:
+    post:
+      summary: Create a new ashram
+      description: Create a new ashram (Admin only)
+      tags: [Ashrams]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - name
+              properties:
+                name:
+                  type: string
+                  description: Ashram name
+                  example: "Himalayan Ashram"
+                location:
+                  type: string
+                  description: Ashram location
+                  example: "Rishikesh, India"
+      responses:
+        "201":
+          description: Ashram created successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Ashram created successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request - Missing or invalid data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              example:
+                meta:
+                  displayMessage: "Ashram name is required"
+                  statusCode: 400
+                  status: "failed"
+                data: {}
+        "401":
+          description: Unauthorized - Missing or invalid token
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "403":
+          description: Forbidden - User doesn't have permission
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              example:
+                meta:
+                  displayMessage: "Unable to create ashram"
+                  statusCode: 500
+                  status: "failed"
+                data: {}
+
+    get:
+      summary: Get all ashrams
+      description: Retrieve list of all ashrams (Admin only)
+      tags: [Ashrams]
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Successfully retrieved ashrams
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Data fetched"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  - _id: "123e4567-e89b-12d3-a456-426614174000"
+                    name: "Himalayan Ashram"
+                    location: "Rishikesh, India"
+                  - _id: "123e4567-e89b-12d3-a456-426614174001"
+                    name: "Vrindavan Ashram"
+                    location: "Vrindavan, India"
+        "401":
+          description: Unauthorized - Missing or invalid token
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "403":
+          description: Forbidden - User doesn't have permission
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              example:
+                meta:
+                  displayMessage: "Unable to fetch ashram data"
+                  statusCode: 500
+                  status: "failed"
+                data: {}
+
+  /ashram/{id}:
+    get:
+      summary: Get ashram by ID
+      description: Retrieve a specific ashram by its ID (Admin only)
+      tags: [Ashrams]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Ashram ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      responses:
+        "200":
+          description: Successfully retrieved ashram
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Data fetched"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  _id: "123e4567-e89b-12d3-a456-426614174000"
+                  name: "Himalayan Ashram"
+                  location: "Rishikesh, India"
+        "400":
+          description: Bad request - Missing ashram ID
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "401":
+          description: Unauthorized - Missing or invalid token
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "403":
+          description: Forbidden - User doesn't have permission
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Ashram not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              example:
+                meta:
+                  displayMessage: "Ashram not found"
+                  statusCode: 404
+                  status: "failed"
+                data: {}
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    put:
+      summary: Update an ashram
+      description: Update an existing ashram by ID (Admin only)
+      tags: [Ashrams]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Ashram ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  description: Updated ashram name
+                  example: "Updated Ashram Name"
+                location:
+                  type: string
+                  description: Updated ashram location
+                  example: "Updated Location, India"
+      responses:
+        "200":
+          description: Ashram updated successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Ashram updated successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request - Missing or invalid data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "401":
+          description: Unauthorized - Missing or invalid token
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "403":
+          description: Forbidden - User doesn't have permission
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Ashram not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    delete:
+      summary: Delete an ashram
+      description: Delete an ashram by ID. Cannot delete if rooms, categories, or staff exist for this ashram.
+      tags: [Ashrams]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Ashram ID
+          schema:
+            type: string
+          example: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+      responses:
+        "200":
+          description: Ashram deleted successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Ashram deleted successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              examples:
+                MissingId:
+                  value:
+                    meta:
+                      displayMessage: "Ashram id is required"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                HasDependencies:
+                  value:
+                    meta:
+                      displayMessage: "Cannot delete ashram: one or more rooms exist for this ashram"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+        "404":
+          description: Ashram not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /room-category:
+    post:
+      summary: Create a new room category
+      description: Create a new room category for an ashram (Admin only)
+      tags: [Room Categories]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - name
+                - ashramId
+              properties:
+                name:
+                  type: string
+                  description: Room category name
+                  example: "dormantry"
+                ashramId:
+                  type: string
+                  format: uuid
+                  description: ID of the ashram
+                  example: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                tariffs:
+                  type: object
+                  description: Tariff rates for different user types
+                  properties:
+                    general:
+                      type: number
+                      description: Rate for general users
+                      example: 120
+                    staffs:
+                      type: number
+                      description: Rate for staff members
+                      example: 100
+                    donor:
+                      type: number
+                      description: Rate for donors
+                      example: 10
+                    allotee:
+                      type: number
+                      description: Rate for allottees
+                      example: 20
+                  example:
+                    general: 120
+                    staffs: 100
+                    donor: 10
+                    allotee: 20
+      responses:
+        "201":
+          description: Room category created successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Room category created successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              examples:
+                MissingData:
+                  value:
+                    meta:
+                      displayMessage: "Room category name and ashram ID are required"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                CategoryExists:
+                  value:
+                    meta:
+                      displayMessage: "Room category already exists"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                InvalidAshram:
+                  value:
+                    meta:
+                      displayMessage: "Invalid ashram id"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+        "401":
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    get:
+      summary: Get all room categories
+      description: Retrieve list of all room categories with ashram details (Admin only)
+      tags: [Room Categories]
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Successfully retrieved room categories
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Data fetched"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  - _id: "123e4567-e89b-12d3-a456-426614174000"
+                    name: "dormantry"
+                    ashramId: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                    ashramName: "Himalayan Ashram"
+                    tariffs:
+                      general: 120
+                      staffs: 100
+                      donor: 10
+                      allotee: 20
+                  - _id: "123e4567-e89b-12d3-a456-426614174001"
+                    name: "Deluxe Room"
+                    ashramId: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                    ashramName: "Himalayan Ashram"
+                    tariffs:
+                      general: 200
+                      staffs: 150
+                      donor: 50
+                      allotee: 80
+        "401":
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /room-category/{id}:
+    get:
+      summary: Get room category by ID
+      description: Retrieve a specific room category by ID (Admin only)
+      tags: [Room Categories]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Room category ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      responses:
+        "200":
+          description: Successfully retrieved room category
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Data fetched"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  _id: "123e4567-e89b-12d3-a456-426614174000"
+                  name: "dormantry"
+                  ashramId: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                  tariffs:
+                    general: 120
+                    staffs: 100
+                    donor: 10
+                    allotee: 20
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Room category not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    put:
+      summary: Update a room category
+      description: Update an existing room category by ID (Admin only)
+      tags: [Room Categories]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Room category ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  description: Updated room category name
+                  example: "Updated Dormantry"
+                tariffs:
+                  type: object
+                  description: Updated tariff rates
+                  properties:
+                    general:
+                      type: number
+                    staffs:
+                      type: number
+                    donor:
+                      type: number
+                    allotee:
+                      type: number
+                  example:
+                    general: 150
+                    staffs: 120
+                    donor: 15
+                    allotee: 25
+      responses:
+        "200":
+          description: Room category updated successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Room category updated successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Room category not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    delete:
+      summary: Delete a room category
+      description: Delete a room category by ID. Cannot delete if rooms reference this category.
+      tags: [Room Categories]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Room category ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      responses:
+        "200":
+          description: Room category deleted successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Room category deleted successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              examples:
+                MissingId:
+                  value:
+                    meta:
+                      displayMessage: "Room category id is required"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                HasRooms:
+                  value:
+                    meta:
+                      displayMessage: "Cannot delete room category: one or more rooms reference this category"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+        "404":
+          description: Room category not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /staff:
+    post:
+      summary: Create a new staff member
+      description: Create a new staff member (Admin only)
+      tags: [Staffs]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - name
+                - userName
+                - password
+                - ashramId
+              properties:
+                name:
+                  type: string
+                  description: Staff full name
+                  example: "John Doe"
+                userName:
+                  type: string
+                  description: Staff username (must be unique)
+                  example: "johndoe"
+                password:
+                  type: string
+                  description: Staff password
+                  example: "password123"
+                ashramId:
+                  type: string
+                  format: uuid
+                  description: ID of the ashram where staff belongs
+                  example: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                phoneNumber:
+                  type: string
+                  description: Staff phone number
+                  example: "282176287"
+                permissions:
+                  type: array
+                  items:
+                    type: string
+                    enum:
+                      [
+                        allocation,
+                        vacation,
+                        maintenance,
+                        extension,
+                        reports,
+                        userManagement,
+                        settings,
+                      ]
+                  description: Staff permissions
+                  example: ["allocation"]
+      responses:
+        "201":
+          description: Staff created successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Staff created successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request - Missing or invalid data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              examples:
+                MissingData:
+                  value:
+                    meta:
+                      displayMessage: "Missing staff data"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                UsernameExists:
+                  value:
+                    meta:
+                      displayMessage: "Username already exists"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                InvalidAshram:
+                  value:
+                    meta:
+                      displayMessage: "Invalid ashram id"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+        "401":
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    get:
+      summary: Get all staff members
+      description: Retrieve list of all staff members (Admin only)
+      tags: [Staffs]
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Successfully retrieved staff list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Data fetched"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  - _id: "123e4567-e89b-12d3-a456-426614174000"
+                    name: "John Doe"
+                    userName: "johndoe"
+                    permissions: ["allocation"]
+                  - _id: "123e4567-e89b-12d3-a456-426614174001"
+                    name: "Jane Smith"
+                    userName: "janesmith"
+                    permissions: ["reports", "settings"]
+        "401":
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /staff/{id}:
+    get:
+      summary: Get staff by ID
+      description: Retrieve a specific staff member by ID (Admin only)
+      tags: [Staffs]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Staff ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      responses:
+        "200":
+          description: Successfully retrieved staff
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Data fetched"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  _id: "123e4567-e89b-12d3-a456-426614174000"
+                  name: "John Doe"
+                  userName: "johndoe"
+                  phoneNumber: "282176287"
+                  permissions: ["allocation"]
+                  ashramId: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+        "400":
+          description: Bad request - Missing staff ID
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Staff not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    put:
+      summary: Update a staff member
+      description: Update an existing staff member by ID (Admin only)
+      tags: [Staffs]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Staff ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  description: Updated staff name
+                  example: "John Updated"
+                phoneNumber:
+                  type: string
+                  description: Updated phone number
+                  example: "9876543210"
+                password:
+                  type: string
+                  description: New password
+                  example: "newpassword123"
+                permissions:
+                  type: array
+                  items:
+                    type: string
+                    enum:
+                      [
+                        allocation,
+                        vacation,
+                        maintenance,
+                        extension,
+                        reports,
+                        userManagement,
+                        settings,
+                      ]
+                  description: Updated permissions
+                  example: ["allocation", "reports"]
+      responses:
+        "200":
+          description: Staff updated successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Staff updated successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Staff not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    delete:
+      summary: Delete a staff member
+      description: Delete a staff member by ID.
+      tags: [Staffs]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Staff ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      responses:
+        "200":
+          description: Staff deleted successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Staff deleted successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request - Missing staff ID
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Staff not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /room:
+    post:
+      summary: Create a new room
+      description: Create a new room in an ashram (Admin only)
+      tags: [Rooms]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - ashramId
+                - roomType
+                - categoryId
+                - roomNumber
+                - capacity
+              properties:
+                ashramId:
+                  type: string
+                  format: uuid
+                  description: ID of the ashram
+                  example: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                roomType:
+                  type: string
+                  enum: [room, dormitoryWithBed, dormitoryWithoutBed, hall]
+                  description: Type of room
+                  example: "room"
+                categoryId:
+                  type: string
+                  format: uuid
+                  description: ID of the room category
+                  example: "123e4567-e89b-12d3-a456-426614174000"
+                roomNumber:
+                  type: string
+                  description: Room number (must be unique per ashram)
+                  example: "101"
+                dormName:
+                  type: string
+                  description: Dormitory name (for dormitory types)
+                  example: "Main Dormitory"
+                capacity:
+                  type: integer
+                  minimum: 1
+                  description: Maximum occupancy capacity
+                  example: 2
+                rentable:
+                  type: boolean
+                  description: Whether the room can be rented
+                  default: true
+                  example: true
+                CT:
+                  type: boolean
+                  description: CT status
+                  default: false
+                  example: false
+                keyStatus:
+                  type: string
+                  enum: [KOB, CT, OCP, OCN, OAP, OAN, OSP, OSN]
+                  description: Key status
+                  default: "KOB"
+                  example: "KOB"
+                remarks:
+                  type: string
+                  description: Additional remarks
+                  example: "Ground floor room"
+      responses:
+        "201":
+          description: Room created successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Room created successfully"
+                  statusCode: 201
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              examples:
+                MissingData:
+                  value:
+                    meta:
+                      displayMessage: "ashramId is required"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                InvalidType:
+                  value:
+                    meta:
+                      displayMessage: "Invalid type value"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                RoomExists:
+                  value:
+                    meta:
+                      displayMessage: "Room number already exists for this ashram"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                InvalidAshram:
+                  value:
+                    meta:
+                      displayMessage: "Invalid ashramId"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                InvalidCategory:
+                  value:
+                    meta:
+                      displayMessage: "Invalid categoryId"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+        "401":
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    get:
+      summary: Get all rooms
+      description: Retrieve list of rooms with optional filtering and pagination (Admin only)
+      tags: [Rooms]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: ashramId
+          in: query
+          required: false
+          description: Filter by ashram ID
+          schema:
+            type: string
+        - name: type
+          in: query
+          required: false
+          description: Filter by room type
+          schema:
+            type: string
+            enum: [room, dormitoryWithBed, dormitoryWithoutBed, hall]
+        - name: status
+          in: query
+          required: false
+          description: Filter by room status
+          schema:
+            type: string
+            enum: [vacant, occupied, reserved, maintenance, guest]
+        - name: keyStatus
+          in: query
+          required: false
+          description: Filter by key status
+          schema:
+            type: string
+            enum: [KOB, CT, OCP, OCN, OAP, OAN, OSP, OSN]
+        - name: page
+          in: query
+          required: false
+          description: Page number for pagination
+          schema:
+            type: integer
+            minimum: 1
+            default: 1
+        - name: limit
+          in: query
+          required: false
+          description: Number of items per page
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+            default: 50
+      responses:
+        "200":
+          description: Successfully retrieved rooms
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Data fetched"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  - _id: "123e4567-e89b-12d3-a456-426614174000"
+                    ashramId: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                    ashramName: "Himalayan Ashram"
+                    roomType: "room"
+                    categoryId: "123e4567-e89b-12d3-a456-426614174001"
+                    category: "Standard"
+                    roomNumber: "101"
+                    dormName: null
+                    capacity: 2
+                    occupiedCount: 0
+                    status: "vacant"
+                    keyStatus: "in_hand"
+                    rentable: true
+                    CT: false
+                    allottee: null
+                    nominee: null
+                  - _id: "123e4567-e89b-12d3-a456-426614174002"
+                    ashramId: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                    ashramName: "Himalayan Ashram"
+                    roomType: "dormitoryWithBed"
+                    categoryId: "123e4567-e89b-12d3-a456-426614174003"
+                    category: "Dormitory"
+                    roomNumber: "D-01"
+                    dormName: "Main Dormitory"
+                    capacity: 20
+                    occupiedCount: 5
+                    status: "occupied"
+                    keyStatus: "in_hand"
+                    rentable: true
+                    CT: false
+                    allottee: null
+                    nominee: null
+        "400":
+          description: Bad request - Invalid query parameters
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "401":
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /room/{id}:
+    get:
+      summary: Get room by ID
+      description: Retrieve a specific room by ID (Admin only)
+      tags: [Rooms]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Room ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      responses:
+        "200":
+          description: Successfully retrieved room
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Data fetched"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  _id: "123e4567-e89b-12d3-a456-426614174000"
+                  ashramId: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                  ashramName: "Himalayan Ashram"
+                  roomType: "room"
+                  categoryId: "123e4567-e89b-12d3-a456-426614174001"
+                  category: "Standard"
+                  roomNumber: "101"
+                  dormName: null
+                  capacity: 2
+                  occupiedCount: 0
+                  status: "vacant"
+                  keyStatus: "in_hand"
+                  rentable: true
+                  CT: false
+                  allottee: null
+                  nominee: null
+        "400":
+          description: Bad request - Missing room ID
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Room not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    put:
+      summary: Update a room
+      description: Update an existing room by ID (Admin only)
+      tags: [Rooms]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Room ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                ashramId:
+                  type: string
+                  format: uuid
+                  description: Updated ashram ID
+                  example: "3b5a3be9-3f5d-416b-8b32-1c70b102ce99"
+                roomType:
+                  type: string
+                  enum: [room, dormitoryWithBed, dormitoryWithoutBed, hall]
+                  description: Updated room type
+                  example: "room"
+                categoryId:
+                  type: string
+                  format: uuid
+                  description: Updated category ID
+                  example: "123e4567-e89b-12d3-a456-426614174001"
+                roomNumber:
+                  type: string
+                  description: Updated room number
+                  example: "102"
+                dormName:
+                  type: string
+                  description: Updated dormitory name
+                  example: "Updated Dormitory"
+                capacity:
+                  type: integer
+                  minimum: 1
+                  description: Updated capacity
+                  example: 3
+                status:
+                  type: string
+                  enum: [vacant, occupied, reserved, maintenance, guest]
+                  description: Updated status
+                  example: "occupied"
+                keyStatus:
+                  type: string
+                  enum: [KOB, CT, OCP, OCN, OAP, OAN, OSP, OSN]
+                  description: Updated key status
+                  example: "in_hand"
+                rentable:
+                  type: boolean
+                  description: Updated rentable status
+                  example: true
+                CT:
+                  type: boolean
+                  description: Updated CT status
+                  example: false
+                allottee:
+                  type: object
+                  description: Allottee information
+                nominee:
+                  type: object
+                  description: Nominee information
+                remarks:
+                  type: string
+                  description: Updated remarks
+                  example: "Updated remarks"
+      responses:
+        "200":
+          description: Room updated successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Room updated successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              examples:
+                InvalidCapacity:
+                  value:
+                    meta:
+                      displayMessage: "New capacity cannot be less than current occupiedCount"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                RoomExists:
+                  value:
+                    meta:
+                      displayMessage: "Another room with this roomNumber exists in the same ashram"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+        "404":
+          description: Room not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    delete:
+      summary: Delete a room
+      description: Delete a room by ID. Cannot delete if room has active occupants.
+      tags: [Rooms]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Room ID
+          schema:
+            type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+      responses:
+        "200":
+          description: Room deleted successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+              example:
+                meta:
+                  displayMessage: "Room deleted successfully"
+                  statusCode: 200
+                  status: "success"
+                data: {}
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+              examples:
+                MissingId:
+                  value:
+                    meta:
+                      displayMessage: "Room id is required"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+                HasOccupants:
+                  value:
+                    meta:
+                      displayMessage: "Cannot delete room with active occupants"
+                      statusCode: 400
+                      status: "failed"
+                    data: {}
+        "404":
+          description: Room not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /registration/walk-in/indian:
+    post:
+      summary: Create Indian Walk-in Registration
+      description: Creates a new group registration for Indian visitors. Staff only.
+      tags: [Registration]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WalkinIndianRequest'
+      responses:
+        '201':
+          description: Registration successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SuccessResponse'
+              example:
+                meta:
+                  displayMessage: "Registration successful"
+                  statusCode: 201
+                  status: "success"
+                data:
+                  groupNumber: "12510240001"
+                  profiles:
+                    - fullName: "Ravi Kumar"
+                      profileId: "uuid-for-ravi"
+                    - fullName: "Priya Kumar"
+                      profileId: "uuid-for-priya"
+        '400':
+          description: Bad request (e.g., no members, invalid data)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '403':
+          description: Forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /registration/walk-in/photo-upload/{profileId}:
+    post:
+      summary: Upload Profile Photo
+      description: Uploads a photo for a specific profile. Staff only.
+      tags: [Registration]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: profileId
+          in: path
+          required: true
+          description: The _id of the profile to update
+          schema:
+            type: string
+          example: "uuid-for-ravi"
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                photo:
+                  type: string
+                  format: binary
+                  description: The image file to upload
+      responses:
+        '200':
+          description: Photo uploaded successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SuccessResponse'
+              example:
+                meta:
+                  displayMessage: "Photo uploaded successfully"
+                  statusCode: 200
+                  status: "success"
+                data:
+                  photoPath: "uploads/profiles/unique-filename.jpg"
+        '400':
+          description: Bad request (e.g., no file)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '404':
+          description: Profile not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /registration/search-by-id:
+    get:
+      summary: Search Visitor by ID
+      description: Searches for an existing visitor profile by their ID number. Staff only.
+      tags: [Registration]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: idNumber
+          in: query
+          required: true
+          description: The ID number (e.g., Aadhaar) to search for.
+          schema:
+            type: string
+          example: "123456789012"
+      responses:
+        '200':
+          description: Profile found
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  meta:
+                    $ref: '#/components/schemas/SuccessResponse/properties/meta'
+                  data:
+                    $ref: '#/components/schemas/Profile'
+              example:
+                meta:
+                  displayMessage: "Profile found"
+                  statusCode: 200
+                  status: "success"
+                data:
+                    profile: # Full Profile object example
+                      _id: "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d"
+                      fullName: "John Doe"
+                      surname: "Doe"
+                      gender: "M"
+                      nationality: "USA"
+                      IorF: "F"
+                      photo: "uploads/profiles/3ec6a2639919a1ffbd4057e69b7ab70c.png" # Example path
+                      phone: "911234567890" # India phone, if available
+                      email: "john.doe@example.com"
+                      dob: "1975-03-10T00:00:00.000Z"
+                      idProof: # In your schema this is an object, not array
+                        type: "Passport"
+                        number: "US1234567"
+                        issuedAt: null # Or "2020-01-01T00:00:00.000Z"
+                        expiry: null # Or "2030-01-01T00:00:00.000Z"
+                      address: { "line1": "100 Global St, Apt 5", "city": "New York" } # Example address
+                      relations: [] # Example relations
+                      createdAt: "2025-10-24T05:46:04.673Z"
+                      updatedAt: "2025-10-24T05:46:04.673Z"
+                    cform: # Full CForm object example (or null if Indian)
+                      _id: "f1e2d3c4-b5a6-9876-fedc-ba9876543210"
+                      visitId: "v1s1t1d1-a2b3-c4d5-e6f7-g8h9i0j1k2l3"
+                      profileId: "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d"
+                      photo: "uploads/profiles/3ec6a2639919a1ffbd4057e69b7ab70c.png"
+                      applicant_givenname: "John"
+                      applicant_surname: "Doe"
+                      applicant_sex: "M"
+                      dobformat: "DY"
+                      applicant_dob: "1975-03-10T00:00:00.000Z"
+                      applicant_special_category: "9"
+                      applicant_nationality: "USA"
+                      applicant_permaddr: "100 Global St, Apt 5"
+                      applicant_permcity: "New York"
+                      applicant_permcountry: "USA"
+                      applicant_refaddr: "Prasanthi Nilayam, Puttaparthi"
+                      applicant_refstate: "2"
+                      applicant_refstatedistr: "28D"
+                      applicant_refpincode: "515134"
+                      applicant_passpno: "US1234567"
+                      applicant_passplcofissue: "Washington DC"
+                      passport_issue_country: "USA"
+                      applicant_passpdoissue: "2020-01-01T00:00:00.000Z"
+                      applicant_passpvalidtill: "2030-01-01T00:00:00.000Z"
+                      applicant_visatype: "17"
+                      applicant_visa_subtype_code: "242"
+                      applicant_visano: "V987654321"
+                      applicant_visaplcoissue: "New York"
+                      visa_issue_country: "USA"
+                      applicant_visadoissue: "2025-09-01T00:00:00.000Z"
+                      applicant_visavalidtill: "2026-03-01T00:00:00.000Z"
+                      applicant_arrivedfromcountry: "USA"
+                      applicant_arrivedfromcity: "New York"
+                      applicant_arrivedfromplace: "BLR Airport"
+                      applicant_doarrivalindia: "2025-11-14T00:00:00.000Z"
+                      applicant_doarrivalhotel: "2025-11-15T00:00:00.000Z"
+                      applicant_timeofarrivalhotel: "10:30"
+                      applicant_intnddurhotel: 5
+                      applicant_purpovisit: "16"
+                      applicant_mcontactnoperm: null
+                      applicant_contactnoperm: null
+                      applicant_mcontactnoinindia: "911234567890"
+                      applicant_contactnoinindia: null
+                      applicant_next_destination_country_out: "USA"
+                      applicant_next_destination_state_IN: null
+                      applicant_next_destination_city_district_IN: null
+                      applicant_next_destination_place_IN: null
+                      saved_as_draft: false
+                      status: "submitted"
+                      submitted_at: "2025-10-26T10:50:00.000Z" # Example submit time
+                      submitted_by_staff_id: "staff-uuid-123"
+                      frro_submission_ref: null
+                      createdAt: "2025-10-26T10:50:00.000Z"
+                      updatedAt: "2025-10-26T10:50:00.000Z"
+        '404':
+          description: Profile not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                meta:
+                  displayMessage: "Profile not found"
+                  statusCode: 404
+                  status: "failed"
+                data: {}
+        '400':
+          description: Bad request (missing idNumber)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /registration/walk-in/overseas:
+    post:
+      summary: Create Overseas Walk-in Registration
+      description: Creates a new group registration for Overseas visitors, including C-Form data. Staff only.
+      tags: [Registration]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WalkinOverseasRequest' # Reference the new schema
+      responses:
+        '201':
+          description: Registration successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SuccessResponse' # Same success response structure
+              example:
+                meta:
+                  displayMessage: "Registration successful"
+                  statusCode: 201 # Or 200 based on your controller
+                  status: "success"
+                data:
+                  groupNumber: "22511150001" # Note '2' prefix
+                  profiles:
+                    - fullName: "John Doe"
+                      profileId: "uuid-for-john"
+                    - fullName: "Jane Doe"
+                      profileId: "uuid-for-jane"
+        '400':
+          description: Bad request (e.g., missing required C-Form fields, invalid data)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '403':
+          description: Forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+components:
+  schemas:
+    SuccessResponse:
+      type: object
+      properties:
+        meta:
+          type: object
+          properties:
+            displayMessage:
+              type: string
+            statusCode:
+              type: integer
+            status:
+              type: string
+              enum: [success]
+        data:
+          type: object
+          description: Response data
+
+    ErrorResponse:
+      type: object
+      properties:
+        meta:
+          type: object
+          properties:
+            displayMessage:
+              type: string
+            statusCode:
+              type: integer
+            status:
+              type: string
+              enum: [failed, error]
+        data:
+          type: object
+
+    Ashram:
+      type: object
+      properties:
+        _id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        location:
+          type: string
+        active:
+          type: boolean
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+
+    Admin:
+      type: object
+      properties:
+        _id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        userName:
+          type: string
+        password:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+        
+    IdProofInput:
+      type: object
+      properties:
+        type:
+          type: string
+          example: "Aadhaar"
+        number:
+          type: string
+          example: "123456789012"
+    MemberInput:
+      type: object
+      required:
+        - isLeader
+        - fullName
+        - dob
+        - gender
+        - phone
+        - relationship
+        - idProof
+      properties:
+        isLeader:
+          type: boolean
+          example: true
+        fullName:
+          type: string
+          example: "Ravi Kumar"
+        dob:
+          type: string
+          format: date
+          example: "1985-04-10"
+        gender:
+          type: string
+          enum: [M, F, O]
+          example: "M"
+        phone:
+          type: string
+          example: "9876543210"
+        relationship:
+          type: string
+          example: "self"
+        idProof:
+          $ref: '#/components/schemas/IdProofInput'
+        address:
+          type: object
+          nullable: true
+    GroupInfo:
+      type: object
+      properties:
+        purpose:
+          type: string
+          example: "Family Visit"
+        commonAddress:
+          type: object
+          example: { "line1": "123 Main St", "city": "Puttaparthi" }
+    StayDates:
+      type: object
+      properties:
+        fromDate:
+          type: string
+          format: date
+          example: "2025-10-24"
+        toDate:
+          type: string
+          format: date
+          example: "2025-10-26"
+    WalkinIndianRequest:
+      type: object
+      required: [groupInfo, stayDates, members]
+      properties:
+        groupInfo:
+          $ref: '#/components/schemas/GroupInfo'
+        stayDates:
+          $ref: '#/components/schemas/StayDates'
+        members:
+          type: array
+          items:
+            $ref: '#/components/schemas/MemberInput'
+
+    Profile:
+      type: object
+      properties:
+        _id:
+          type: string
+        fullName:
+          type: string
+        surname:
+          type: string
+        gender:
+          type: string
+        nationality:
+          type: string
+        IorF:
+          type: string
+        photo:
+          type: string
+        phone:
+          type: string
+        email:
+          type: string
+        dob:
+          type: string
+          format: date-time
+        idProof:
+          type: object
+          properties:
+            type: 
+              type: string
+            number:
+              type: string
+        address:
+          type: object
+
+    CFormInput:
+      type: object
+      required:
+        - applicant_givenname
+        - applicant_sex
+        - dobformat
+        - applicant_dob
+        - applicant_special_category
+        - applicant_nationality
+        - applicant_permaddr
+        - applicant_permcity
+        - applicant_permcountry
+        - applicant_refaddr
+        - applicant_refstate
+        - applicant_refstatedistr
+        - applicant_refpincode
+        - applicant_passpno
+        - applicant_purpovisit
+      properties:
+        applicant_givenname: { type: string, example: "John" }
+        applicant_surname: { type: string, nullable: true, example: "Doe" }
+        applicant_sex: { type: string, enum: [M, F, O], example: "M" }
+        dobformat: { type: string, enum: [YY, MY, AG, DY], example: "DY" }
+        applicant_dob: { type: string, format: date, example: "1975-03-10" }
+        applicant_special_category: { type: string, description: "FRRO Code for Special Category", example: "9" }
+        applicant_nationality: { type: string, description: "3-letter ISO Country Code", example: "USA" }
+        applicant_permaddr: { type: string, example: "100 Global St, Apt 5" }
+        applicant_permcity: { type: string, example: "New York" }
+        applicant_permcountry: { type: string, description: "3-letter ISO Country Code", example: "USA" }
+        applicant_refaddr: { type: string, description: "Hardcoded to Puttaparthi", example: "Prasanthi Nilayam, Puttaparthi" }
+        applicant_refstate: { type: string, description: "Hardcoded to Puttaparthi (State Code)", example: "2" }
+        applicant_refstatedistr: { type: string, description: "Hardcoded to Puttaparthi (District Code)", example: "28D" }
+        applicant_refpincode: { type: string, description: "Hardcoded to Puttaparthi", example: "515134" }
+        applicant_passpno: { type: string, example: "US1234567" }
+        applicant_passplcofissue: { type: string, nullable: true, example: "Washington DC" }
+        passport_issue_country: { type: string, nullable: true, description: "3-letter ISO Country Code", example: "USA" }
+        applicant_passpdoissue: { type: string, format: date, nullable: true, example: "2020-01-01" }
+        applicant_passpvalidtill: { type: string, format: date, nullable: true, example: "2030-01-01" }
+        applicant_visatype: { type: string, nullable: true, description: "FRRO Code for Visa Type", example: "17" }
+        applicant_visa_subtype_code: { type: string, nullable: true, description: "FRRO Code for Visa Subtype", example: "242" }
+        applicant_visano: { type: string, nullable: true, example: "V987654321" }
+        applicant_visaplcoissue: { type: string, nullable: true, example: "New York" }
+        visa_issue_country: { type: string, nullable: true, description: "3-letter ISO Country Code", example: "USA" }
+        applicant_visadoissue: { type: string, format: date, nullable: true, example: "2025-09-01" }
+        applicant_visavalidtill: { type: string, format: date, nullable: true, example: "2026-03-01" }
+        applicant_arrivedfromcountry: { type: string, nullable: true, description: "3-letter ISO Country Code", example: "USA" }
+        applicant_arrivedfromcity: { type: string, nullable: true, example: "New York" }
+        applicant_arrivedfromplace: { type: string, nullable: true, description: "Port of Entry", example: "BLR Airport" }
+        applicant_doarrivalindia: { type: string, format: date, nullable: true, example: "2025-11-14" }
+        applicant_doarrivalhotel: { type: string, format: date, nullable: true, example: "2025-11-15" }
+        applicant_timeofarrivalhotel: { type: string, nullable: true, pattern: '^[0-2][0-9]:[0-5][0-9]$', example: "10:30" }
+        applicant_intnddurhotel: { type: integer, nullable: true, example: 5 }
+        applicant_purpovisit: { type: string, description: "FRRO Code for Purpose", example: "16" }
+        applicant_mcontactnoperm: { type: string, nullable: true, example: "+12125551234" }
+        applicant_contactnoperm: { type: string, nullable: true, example: "+12125555678" }
+        applicant_mcontactnoinindia: { type: string, nullable: true, example: "911234567890" }
+        applicant_contactnoinindia: { type: string, nullable: true, example: "08555287390" }
+        applicant_next_destination_country_out: { type: string, nullable: true, description: "3-letter ISO Country Code", example: "USA" }
+        applicant_next_destination_state_IN: { type: string, nullable: true, description: "FRRO State Code if next dest is India" }
+        applicant_next_destination_city_district_IN: { type: string, nullable: true, description: "FRRO District Code if next dest is India" }
+        applicant_next_destination_place_IN: { type: string, nullable: true, description: "Place name if next dest is India" }
+
+    OverseasMemberInput:
+      type: object
+      required:
+        - isLeader
+        - relationship
+        - idProof
+        - cform
+      properties:
+        isLeader:
+          type: boolean
+          example: true
+        phone:
+          type: string
+          nullable: true
+          description: Optional India phone number
+          example: "911234567890"
+        relationship:
+          type: string
+          example: "self"
+        idProof:
+          type: object
+          required: [type, number]
+          properties:
+            type:
+              type: string
+              enum: [Passport]
+              example: "Passport"
+            number:
+              type: string
+              description: Passport number (must match CForm)
+              example: "US1234567"
+        address:
+          type: object
+          nullable: true
+          description: Optional override for common address
+        cform:
+          $ref: '#/components/schemas/CFormInput'
+
+    # Schema for the Overseas Walk-in Request Body
+    WalkinOverseasRequest:
+      type: object
+      required: [groupInfo, stayDates, members]
+      properties:
+        groupInfo:
+          $ref: '#/components/schemas/GroupInfo'
+        stayDates:
+          $ref: '#/components/schemas/StayDates'
+        members:
+          type: array
+          items:
+            $ref: '#/components/schemas/OverseasMemberInput'
+
+    # Schema for the C-Form data returned by Search
+    CFormOutput:
+      # You can copy the properties from CFormInput, but change date formats to date-time
+      # Or reference your actual CForms Mongoose model structure if it's different
+      type: object
+      properties:
+        _id: { type: string }
+        visitId: { type: string }
+        profileId: { type: string }
+        photo: { type: string, nullable: true }
+        applicant_givenname: { type: string }
+        # ... Add ALL fields from your CForms.ts model, using date-time for dates ...
+        createdAt: { type: string, format: 'date-time' }
+        updatedAt: { type: string, format: 'date-time' }
+
+    # Schema for the Search Visitor Response Body
+    SearchVisitorResponseData:
+      type: object
+      properties:
+        profile:
+          $ref: '#/components/schemas/Profile' # Use the Profile schema you defined earlier
+        cform:
+          oneOf: # Can be null if Indian or no CForm found
+            - $ref: '#/components/schemas/CFormOutput'
+            - type: 'null'
+          nullable: true
+
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: JWT token obtained from login endpoint
+
+security:
+  - bearerAuth: []

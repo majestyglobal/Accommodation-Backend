@@ -1,0 +1,6820 @@
+{
+  "applicant_sex": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "M",
+      "text": "Male"
+    },
+    {
+      "value": "F",
+      "text": "Female"
+    },
+    {
+      "value": "X",
+      "text": "Transgender"
+    }
+  ],
+  "dobformat": [
+    {
+      "value": "",
+      "text": "Date of birth Date Formats"
+    },
+    {
+      "value": "DY",
+      "text": "Date of birth in DD/MM/YYYY"
+    },
+    {
+      "value": "YY",
+      "text": "Year of birth in YYYY"
+    },
+    {
+      "value": "MY",
+      "text": "Month & Year of birth in MM/YYYY"
+    },
+    {
+      "value": "AG",
+      "text": "Age in XXX years"
+    }
+  ],
+  "applicant_special_category": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "13",
+      "text": "Born in India"
+    },
+    {
+      "value": "3",
+      "text": "Crew"
+    },
+    {
+      "value": "7",
+      "text": "Diplomat Exempted"
+    },
+    {
+      "value": "4",
+      "text": "Emergency Transit"
+    },
+    {
+      "value": "14",
+      "text": "Indian Origin"
+    },
+    {
+      "value": "12",
+      "text": "Loss of Passport"
+    },
+    {
+      "value": "10",
+      "text": "OCI"
+    },
+    {
+      "value": "6",
+      "text": "Official Exempted"
+    },
+    {
+      "value": "8",
+      "text": "Other Exempted"
+    },
+    {
+      "value": "9",
+      "text": "Others"
+    },
+    {
+      "value": "11",
+      "text": "PIO"
+    },
+    {
+      "value": "2",
+      "text": "Refugee"
+    },
+    {
+      "value": "5",
+      "text": "TLP"
+    }
+  ],
+  "applicant_nationality": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "AFG",
+      "text": "AFGHANISTAN"
+    },
+    {
+      "value": "ALA",
+      "text": "ALAND ISLANDS"
+    },
+    {
+      "value": "ALB",
+      "text": "ALBANIA"
+    },
+    {
+      "value": "DZA",
+      "text": "ALGERIA"
+    },
+    {
+      "value": "ASM",
+      "text": "AMERICAN SAMOA"
+    },
+    {
+      "value": "AND",
+      "text": "ANDORRA"
+    },
+    {
+      "value": "AGO",
+      "text": "ANGOLA"
+    },
+    {
+      "value": "AIA",
+      "text": "ANGUILLA"
+    },
+    {
+      "value": "ATA",
+      "text": "ANTARCTICA"
+    },
+    {
+      "value": "ATG",
+      "text": "ANTIGUA AND BARBUDA"
+    },
+    {
+      "value": "ARG",
+      "text": "ARGENTINA"
+    },
+    {
+      "value": "ARM",
+      "text": "ARMENIA"
+    },
+    {
+      "value": "ABW",
+      "text": "ARUBA"
+    },
+    {
+      "value": "AUS",
+      "text": "AUSTRALIA"
+    },
+    {
+      "value": "AUT",
+      "text": "AUSTRIA"
+    },
+    {
+      "value": "AZE",
+      "text": "AZERBAIJAN"
+    },
+    {
+      "value": "BHS",
+      "text": "BAHAMAS"
+    },
+    {
+      "value": "BHR",
+      "text": "BAHRAIN"
+    },
+    {
+      "value": "BGD",
+      "text": "BANGLADESH"
+    },
+    {
+      "value": "BRB",
+      "text": "BARBADOS"
+    },
+    {
+      "value": "BLR",
+      "text": "BELARUS"
+    },
+    {
+      "value": "BEL",
+      "text": "BELGIUM"
+    },
+    {
+      "value": "BLZ",
+      "text": "BELIZE"
+    },
+    {
+      "value": "BEN",
+      "text": "BENIN (DAHOMEY)"
+    },
+    {
+      "value": "BMU",
+      "text": "BERMUDA"
+    },
+    {
+      "value": "BTN",
+      "text": "BHUTAN"
+    },
+    {
+      "value": "BOL",
+      "text": "BOLIVIA"
+    },
+    {
+      "value": "BIH",
+      "text": "BOSNIA AND HERZEGOVINA"
+    },
+    {
+      "value": "BWA",
+      "text": "BOTSWANA"
+    },
+    {
+      "value": "BVT",
+      "text": "BOUVET ISLAND"
+    },
+    {
+      "value": "BRA",
+      "text": "BRAZIL"
+    },
+    {
+      "value": "IOT",
+      "text": "BRITISH INDIAN OCEAN TERRITORY"
+    },
+    {
+      "value": "BRN",
+      "text": "BRUNEI DARUSSALAM"
+    },
+    {
+      "value": "BGR",
+      "text": "BULGARIA"
+    },
+    {
+      "value": "BFA",
+      "text": "BURKINA FASO ( UPPER VOLTA)"
+    },
+    {
+      "value": "BDI",
+      "text": "BURUNDI"
+    },
+    {
+      "value": "KHM",
+      "text": "CAMBODIA (KAMPUCHEA)"
+    },
+    {
+      "value": "CMR",
+      "text": "CAMEROON"
+    },
+    {
+      "value": "CAN",
+      "text": "CANADA"
+    },
+    {
+      "value": "CPV",
+      "text": "CAPE VERDE ISLANDS"
+    },
+    {
+      "value": "XCC",
+      "text": "CARRIBEAN COMMUNITY"
+    },
+    {
+      "value": "CYM",
+      "text": "CAYMAN ISLANDS"
+    },
+    {
+      "value": "CAF",
+      "text": "CENTRAL AFRICAN REPUBLIC"
+    },
+    {
+      "value": "TCD",
+      "text": "CHAD"
+    },
+    {
+      "value": "CHL",
+      "text": "CHILE"
+    },
+    {
+      "value": "CHN",
+      "text": "CHINA"
+    },
+    {
+      "value": "CXR",
+      "text": "CHRISTMAS ISLANDS"
+    },
+    {
+      "value": "CCK",
+      "text": "COCOS (KEELING) ISLANDS"
+    },
+    {
+      "value": "COL",
+      "text": "COLOMBIA"
+    },
+    {
+      "value": "COM",
+      "text": "COMOROS"
+    },
+    {
+      "value": "COG",
+      "text": "CONGO"
+    },
+    {
+      "value": "COD",
+      "text": "CONGO, DEMOCRATIC REPUBLIC OF THE (ZAIRE)"
+    },
+    {
+      "value": "COK",
+      "text": "COOK ISLANDS"
+    },
+    {
+      "value": "CRI",
+      "text": "COSTA RICA"
+    },
+    {
+      "value": "CIV",
+      "text": "COTE DIVOIRE"
+    },
+    {
+      "value": "HRV",
+      "text": "CROATIA -REPUBLIC OF CROATIA"
+    },
+    {
+      "value": "CUB",
+      "text": "CUBA"
+    },
+    {
+      "value": "CYP",
+      "text": "CYPRUS"
+    },
+    {
+      "value": "CZE",
+      "text": "CZECH REPUBLIC"
+    },
+    {
+      "value": "DNK",
+      "text": "DENMARK"
+    },
+    {
+      "value": "DJI",
+      "text": "DJIBOUTI"
+    },
+    {
+      "value": "DMA",
+      "text": "DOMINICA"
+    },
+    {
+      "value": "DOM",
+      "text": "DOMINICAN REPUBLIC"
+    },
+    {
+      "value": "TLS",
+      "text": "EAST TIMOR, DEMOCRATIC REPUBLIC OF"
+    },
+    {
+      "value": "ECU",
+      "text": "ECUADOR"
+    },
+    {
+      "value": "EGY",
+      "text": "EGYPT"
+    },
+    {
+      "value": "SLV",
+      "text": "EL SALVADOR"
+    },
+    {
+      "value": "GNQ",
+      "text": "EQUITORIAL GUINEA"
+    },
+    {
+      "value": "ERI",
+      "text": "ERITREA"
+    },
+    {
+      "value": "EST",
+      "text": "ESTONIA"
+    },
+    {
+      "value": "ETH",
+      "text": "ETHIOPIA"
+    },
+    {
+      "value": "FLK",
+      "text": "FALKLAND ISLANDS (MALVINAS)"
+    },
+    {
+      "value": "FRO",
+      "text": "FAROE ISLANDS"
+    },
+    {
+      "value": "FJI",
+      "text": "FIJI"
+    },
+    {
+      "value": "FIN",
+      "text": "FINLAND"
+    },
+    {
+      "value": "FRA",
+      "text": "FRANCE"
+    },
+    {
+      "value": "FXX",
+      "text": "FRANCE METROPOLITAN"
+    },
+    {
+      "value": "GUF",
+      "text": "FRENCH GUIANA"
+    },
+    {
+      "value": "ATF",
+      "text": "FRENCH SOUTHERN TERRITORIES"
+    },
+    {
+      "value": "GAB",
+      "text": "GABON"
+    },
+    {
+      "value": "GMB",
+      "text": "GAMBIA"
+    },
+    {
+      "value": "GEO",
+      "text": "GEORGIA"
+    },
+    {
+      "value": "DEU",
+      "text": "GERMANY"
+    },
+    {
+      "value": "GHA",
+      "text": "GHANA"
+    },
+    {
+      "value": "GIB",
+      "text": "GIBRALTAR"
+    },
+    {
+      "value": "GRC",
+      "text": "GREECE"
+    },
+    {
+      "value": "GRL",
+      "text": "GREENLAND"
+    },
+    {
+      "value": "GRD",
+      "text": "GRENADA"
+    },
+    {
+      "value": "GLP",
+      "text": "GUADELOUPE"
+    },
+    {
+      "value": "GUM",
+      "text": "GUAM"
+    },
+    {
+      "value": "GTM",
+      "text": "GUATEMALA"
+    },
+    {
+      "value": "GGY",
+      "text": "GUERNSEY"
+    },
+    {
+      "value": "GIN",
+      "text": "GUINEA"
+    },
+    {
+      "value": "GNB",
+      "text": "GUINEA BISSAU"
+    },
+    {
+      "value": "GUY",
+      "text": "GUYANA"
+    },
+    {
+      "value": "HTI",
+      "text": "HAITI"
+    },
+    {
+      "value": "HMD",
+      "text": "HEARD AND MCDONALD ISLANDS"
+    },
+    {
+      "value": "VAT",
+      "text": "HOLY SEE (VATICAN CITY STATE)"
+    },
+    {
+      "value": "HND",
+      "text": "HONDURAS"
+    },
+    {
+      "value": "HKG",
+      "text": "HONG KONG"
+    },
+    {
+      "value": "HUN",
+      "text": "HUNGARY"
+    },
+    {
+      "value": "ISL",
+      "text": "ICELAND"
+    },
+    {
+      "value": "IND",
+      "text": "INDIA"
+    },
+    {
+      "value": "IDN",
+      "text": "INDONESIA"
+    },
+    {
+      "value": "IRN",
+      "text": "IRAN"
+    },
+    {
+      "value": "IRQ",
+      "text": "IRAQ"
+    },
+    {
+      "value": "IRL",
+      "text": "IRELAND"
+    },
+    {
+      "value": "IMN",
+      "text": "ISLE OF MAN"
+    },
+    {
+      "value": "ISR",
+      "text": "ISRAEL"
+    },
+    {
+      "value": "ITA",
+      "text": "ITALY"
+    },
+    {
+      "value": "JAM",
+      "text": "JAMAICA"
+    },
+    {
+      "value": "JPN",
+      "text": "JAPAN"
+    },
+    {
+      "value": "JEY",
+      "text": "JERSEY"
+    },
+    {
+      "value": "JOR",
+      "text": "JORDAN"
+    },
+    {
+      "value": "KAZ",
+      "text": "KAZAKHSTAN"
+    },
+    {
+      "value": "KEN",
+      "text": "KENYA"
+    },
+    {
+      "value": "SWZ",
+      "text": "KINGDOM OF ESWATINI"
+    },
+    {
+      "value": "KIR",
+      "text": "KIRIBATI"
+    },
+    {
+      "value": "PRK",
+      "text": "KOREA, DEMOCRATIC PEOPLES REPUBLIC OF"
+    },
+    {
+      "value": "KOR",
+      "text": "KOREA, REPUBLIC OF"
+    },
+    {
+      "value": "KWT",
+      "text": "KUWAIT"
+    },
+    {
+      "value": "KGZ",
+      "text": "KYRGYZSTAN"
+    },
+    {
+      "value": "LAO",
+      "text": "LAOS"
+    },
+    {
+      "value": "LVA",
+      "text": "LATVIA"
+    },
+    {
+      "value": "LBN",
+      "text": "LEBANON"
+    },
+    {
+      "value": "LSO",
+      "text": "LESOTHO"
+    },
+    {
+      "value": "LBR",
+      "text": "LIBERIA"
+    },
+    {
+      "value": "LBY",
+      "text": "LIBYA"
+    },
+    {
+      "value": "LIE",
+      "text": "LIECHTENSTEIN"
+    },
+    {
+      "value": "LTU",
+      "text": "LITHUANIA"
+    },
+    {
+      "value": "LUX",
+      "text": "LUXEMBOURG"
+    },
+    {
+      "value": "MAC",
+      "text": "MACAU"
+    },
+    {
+      "value": "MDG",
+      "text": "MADAGASCAR"
+    },
+    {
+      "value": "MWI",
+      "text": "MALAWI"
+    },
+    {
+      "value": "MYS",
+      "text": "MALAYSIA"
+    },
+    {
+      "value": "MDV",
+      "text": "MALDIVES"
+    },
+    {
+      "value": "MLI",
+      "text": "MALI"
+    },
+    {
+      "value": "MLT",
+      "text": "MALTA"
+    },
+    {
+      "value": "MHL",
+      "text": "MARSHALL ISLANDS"
+    },
+    {
+      "value": "MTQ",
+      "text": "MARTINIQUE"
+    },
+    {
+      "value": "MRT",
+      "text": "MAURITANIA"
+    },
+    {
+      "value": "MUS",
+      "text": "MAURITIUS"
+    },
+    {
+      "value": "MYT",
+      "text": "MAYOTTE"
+    },
+    {
+      "value": "MEX",
+      "text": "MEXICO"
+    },
+    {
+      "value": "FSM",
+      "text": "MICRONESIA, FEDERATED STATES OF"
+    },
+    {
+      "value": "MDA",
+      "text": "MOLDOVA, REPUBLIC OF"
+    },
+    {
+      "value": "MCO",
+      "text": "MONACO"
+    },
+    {
+      "value": "MNG",
+      "text": "MONGOLIA"
+    },
+    {
+      "value": "MNE",
+      "text": "MONTENEGRO"
+    },
+    {
+      "value": "MSR",
+      "text": "MONTSERRAT"
+    },
+    {
+      "value": "MAR",
+      "text": "MOROCCO"
+    },
+    {
+      "value": "MOZ",
+      "text": "MOZAMBIQUE"
+    },
+    {
+      "value": "MMR",
+      "text": "MYANMAR (BURMA)"
+    },
+    {
+      "value": "NAM",
+      "text": "NAMIBIA"
+    },
+    {
+      "value": "NRU",
+      "text": "NAURU"
+    },
+    {
+      "value": "NPL",
+      "text": "NEPAL"
+    },
+    {
+      "value": "NLD",
+      "text": "NETHERLANDS"
+    },
+    {
+      "value": "ANT",
+      "text": "NETHERLANDS ANTILLES"
+    },
+    {
+      "value": "NTZ",
+      "text": "NEUTRAL ZONE"
+    },
+    {
+      "value": "NCL",
+      "text": "NEW CALEDONIA"
+    },
+    {
+      "value": "NZL",
+      "text": "NEW ZEALAND"
+    },
+    {
+      "value": "NIC",
+      "text": "NICARAGUA"
+    },
+    {
+      "value": "NER",
+      "text": "NIGER"
+    },
+    {
+      "value": "NGA",
+      "text": "NIGERIA"
+    },
+    {
+      "value": "NIU",
+      "text": "NIUE"
+    },
+    {
+      "value": "NFK",
+      "text": "NORFOLK ISLAND"
+    },
+    {
+      "value": "MNP",
+      "text": "NORTHERN MARIANA ISLANDS"
+    },
+    {
+      "value": "NOR",
+      "text": "NORWAY"
+    },
+    {
+      "value": "OMN",
+      "text": "OMAN"
+    },
+    {
+      "value": "PAK",
+      "text": "PAKISTAN"
+    },
+    {
+      "value": "PLW",
+      "text": "PALAU"
+    },
+    {
+      "value": "PSE",
+      "text": "PALESTINE"
+    },
+    {
+      "value": "PAN",
+      "text": "PANAMA"
+    },
+    {
+      "value": "PNG",
+      "text": "PAPUA NEW GUINEA"
+    },
+    {
+      "value": "PRY",
+      "text": "PARAGUAY"
+    },
+    {
+      "value": "XXX",
+      "text": "PERSON OF UNSPECIFIED NATIONALITY"
+    },
+    {
+      "value": "PER",
+      "text": "PERU"
+    },
+    {
+      "value": "PHL",
+      "text": "PHILIPPINES"
+    },
+    {
+      "value": "PCN",
+      "text": "PITCAIRN"
+    },
+    {
+      "value": "POL",
+      "text": "POLAND"
+    },
+    {
+      "value": "PRT",
+      "text": "PORTUGAL"
+    },
+    {
+      "value": "PRI",
+      "text": "PUERTO RICO"
+    },
+    {
+      "value": "QAT",
+      "text": "QATAR"
+    },
+    {
+      "value": "XXB",
+      "text": "REFUGEE"
+    },
+    {
+      "value": "XXC",
+      "text": "REFUGEE (NON-CONVENTIONAL) OTHER THAN XXB"
+    },
+    {
+      "value": "MKD",
+      "text": "REPUBLIC OF NORTH MACEDONIA"
+    },
+    {
+      "value": "UNK",
+      "text": "RESIDENT OF KOSOVO (UNMIK)"
+    },
+    {
+      "value": "REU",
+      "text": "REUNION ISLANDS"
+    },
+    {
+      "value": "ROU",
+      "text": "ROMANIA"
+    },
+    {
+      "value": "RUS",
+      "text": "RUSSIAN FEDERATION"
+    },
+    {
+      "value": "RWA",
+      "text": "RWANDA"
+    },
+    {
+      "value": "BLM",
+      "text": "SAINT BARTHELEMY"
+    },
+    {
+      "value": "SHN",
+      "text": "SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+    },
+    {
+      "value": "KNA",
+      "text": "SAINT KITTS AND NEVIS"
+    },
+    {
+      "value": "LCA",
+      "text": "SAINT LUCIA"
+    },
+    {
+      "value": "SPM",
+      "text": "SAINT PIERRE AND MIQUELON"
+    },
+    {
+      "value": "VCT",
+      "text": "SAINT VINCENT AND THE GRENADINES"
+    },
+    {
+      "value": "WSM",
+      "text": "SAMOA"
+    },
+    {
+      "value": "SMR",
+      "text": "SAN MARINO"
+    },
+    {
+      "value": "STP",
+      "text": "SAO TOME AND PRINCIPE"
+    },
+    {
+      "value": "SAU",
+      "text": "SAUDI ARABIA"
+    },
+    {
+      "value": "SEN",
+      "text": "SENEGAL"
+    },
+    {
+      "value": "SRB",
+      "text": "SERBIA"
+    },
+    {
+      "value": "SYC",
+      "text": "SEYCHELLES"
+    },
+    {
+      "value": "SLE",
+      "text": "SIERRA LEONE"
+    },
+    {
+      "value": "SGP",
+      "text": "SINGAPORE"
+    },
+    {
+      "value": "SVK",
+      "text": "SLOVAK REPUBLIC"
+    },
+    {
+      "value": "SVN",
+      "text": "SLOVENIA"
+    },
+    {
+      "value": "SLB",
+      "text": "SOLOMON ISLANDS"
+    },
+    {
+      "value": "SOM",
+      "text": "SOMALIA"
+    },
+    {
+      "value": "ZAF",
+      "text": "SOUTH AFRICA"
+    },
+    {
+      "value": "SGS",
+      "text": "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS"
+    },
+    {
+      "value": "SSD",
+      "text": "SOUTH SUDAN"
+    },
+    {
+      "value": "XOM",
+      "text": "SOVEREIGN MILITARY ORDER OF MALTA"
+    },
+    {
+      "value": "ESP",
+      "text": "SPAIN"
+    },
+    {
+      "value": "LKA",
+      "text": "SRI LANKA"
+    },
+    {
+      "value": "XXA",
+      "text": "STATELESS PERSON"
+    },
+    {
+      "value": "SDN",
+      "text": "SUDAN"
+    },
+    {
+      "value": "SUR",
+      "text": "SURINAME"
+    },
+    {
+      "value": "SJM",
+      "text": "SVALBARD AND JAN MAYEN ISLANDS"
+    },
+    {
+      "value": "SWE",
+      "text": "SWEDEN"
+    },
+    {
+      "value": "CHE",
+      "text": "SWITZERLAND"
+    },
+    {
+      "value": "SYR",
+      "text": "SYRIA"
+    },
+    {
+      "value": "TWN",
+      "text": "TAIWAN"
+    },
+    {
+      "value": "TJK",
+      "text": "TAJIKISTAN"
+    },
+    {
+      "value": "TZA",
+      "text": "TANZANIA"
+    },
+    {
+      "value": "THA",
+      "text": "THAILAND"
+    },
+    {
+      "value": "TBT",
+      "text": "TIBETAN ORIGIN"
+    },
+    {
+      "value": "TGO",
+      "text": "TOGO"
+    },
+    {
+      "value": "TKL",
+      "text": "TOKELAU"
+    },
+    {
+      "value": "TON",
+      "text": "TONGA"
+    },
+    {
+      "value": "TTO",
+      "text": "TRINIDAD AND TOBAGO"
+    },
+    {
+      "value": "TUN",
+      "text": "TUNISIA"
+    },
+    {
+      "value": "TUR",
+      "text": "TURKEY"
+    },
+    {
+      "value": "TKM",
+      "text": "TURKMENISTAN"
+    },
+    {
+      "value": "TCA",
+      "text": "TURKS AND CAICOS ISLANDS"
+    },
+    {
+      "value": "TUV",
+      "text": "TUVALU"
+    },
+    {
+      "value": "UGA",
+      "text": "UGANDA"
+    },
+    {
+      "value": "GBD",
+      "text": "UK BRITISH DEPENDENT TERRITORIES CITIZEN"
+    },
+    {
+      "value": "GBO",
+      "text": "UK BRITISH OVERSEAS CITIZEN"
+    },
+    {
+      "value": "GBN",
+      "text": "UK BRITISH OVERSEAS NATIONAL"
+    },
+    {
+      "value": "GBP",
+      "text": "UK BRITISH PROTECTED PERSON"
+    },
+    {
+      "value": "GBS",
+      "text": "UK BRITISH SUBJECT"
+    },
+    {
+      "value": "UKR",
+      "text": "UKRAINE"
+    },
+    {
+      "value": "ARE",
+      "text": "UNITED ARAB EMIRATES"
+    },
+    {
+      "value": "GBR",
+      "text": "UNITED KINGDOM"
+    },
+    {
+      "value": "UNO",
+      "text": "UNITED NATIONS ORGANIZATION"
+    },
+    {
+      "value": "UNA",
+      "text": "UNITED NATIONS SPECIALIZED AGENCY"
+    },
+    {
+      "value": "UMI",
+      "text": "UNITED STATES MINOR OUTLYING ISLANDS"
+    },
+    {
+      "value": "USA",
+      "text": "UNITED STATES OF AMERICA"
+    },
+    {
+      "value": "URY",
+      "text": "URUGUAY"
+    },
+    {
+      "value": "UZB",
+      "text": "UZBEKISTAN"
+    },
+    {
+      "value": "VUT",
+      "text": "VANUATU (NEW HEBRIDES)"
+    },
+    {
+      "value": "VEN",
+      "text": "VENEZUELA"
+    },
+    {
+      "value": "VNM",
+      "text": "VIETNAM"
+    },
+    {
+      "value": "VGB",
+      "text": "VIRGIN ISLANDS (BRITISH)"
+    },
+    {
+      "value": "VIR",
+      "text": "VIRGIN ISLANDS (US)"
+    },
+    {
+      "value": "WLF",
+      "text": "WALLIS AND FUTUNA ISLANDS"
+    },
+    {
+      "value": "ESH",
+      "text": "WESTERN SAHARA"
+    },
+    {
+      "value": "YEM",
+      "text": "YEMEN"
+    },
+    {
+      "value": "YUG",
+      "text": "YUGOSLAVIA"
+    },
+    {
+      "value": "ZMB",
+      "text": "ZAMBIA"
+    },
+    {
+      "value": "ZWE",
+      "text": "ZIMBABWE"
+    }
+  ],
+  "applicant_permcountry": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "AFG",
+      "text": "AFGHANISTAN"
+    },
+    {
+      "value": "ALA",
+      "text": "ALAND ISLANDS"
+    },
+    {
+      "value": "ALB",
+      "text": "ALBANIA"
+    },
+    {
+      "value": "DZA",
+      "text": "ALGERIA"
+    },
+    {
+      "value": "ASM",
+      "text": "AMERICAN SAMOA"
+    },
+    {
+      "value": "AND",
+      "text": "ANDORRA"
+    },
+    {
+      "value": "AGO",
+      "text": "ANGOLA"
+    },
+    {
+      "value": "AIA",
+      "text": "ANGUILLA"
+    },
+    {
+      "value": "ATA",
+      "text": "ANTARCTICA"
+    },
+    {
+      "value": "ATG",
+      "text": "ANTIGUA AND BARBUDA"
+    },
+    {
+      "value": "ARG",
+      "text": "ARGENTINA"
+    },
+    {
+      "value": "ARM",
+      "text": "ARMENIA"
+    },
+    {
+      "value": "ABW",
+      "text": "ARUBA"
+    },
+    {
+      "value": "AUS",
+      "text": "AUSTRALIA"
+    },
+    {
+      "value": "AUT",
+      "text": "AUSTRIA"
+    },
+    {
+      "value": "AZE",
+      "text": "AZERBAIJAN"
+    },
+    {
+      "value": "BHS",
+      "text": "BAHAMAS"
+    },
+    {
+      "value": "BHR",
+      "text": "BAHRAIN"
+    },
+    {
+      "value": "BGD",
+      "text": "BANGLADESH"
+    },
+    {
+      "value": "BRB",
+      "text": "BARBADOS"
+    },
+    {
+      "value": "BLR",
+      "text": "BELARUS"
+    },
+    {
+      "value": "BEL",
+      "text": "BELGIUM"
+    },
+    {
+      "value": "BLZ",
+      "text": "BELIZE"
+    },
+    {
+      "value": "BEN",
+      "text": "BENIN (DAHOMEY)"
+    },
+    {
+      "value": "BMU",
+      "text": "BERMUDA"
+    },
+    {
+      "value": "BTN",
+      "text": "BHUTAN"
+    },
+    {
+      "value": "BOL",
+      "text": "BOLIVIA"
+    },
+    {
+      "value": "BIH",
+      "text": "BOSNIA AND HERZEGOVINA"
+    },
+    {
+      "value": "BWA",
+      "text": "BOTSWANA"
+    },
+    {
+      "value": "BVT",
+      "text": "BOUVET ISLAND"
+    },
+    {
+      "value": "BRA",
+      "text": "BRAZIL"
+    },
+    {
+      "value": "IOT",
+      "text": "BRITISH INDIAN OCEAN TERRITORY"
+    },
+    {
+      "value": "BRN",
+      "text": "BRUNEI DARUSSALAM"
+    },
+    {
+      "value": "BGR",
+      "text": "BULGARIA"
+    },
+    {
+      "value": "BFA",
+      "text": "BURKINA FASO ( UPPER VOLTA)"
+    },
+    {
+      "value": "BDI",
+      "text": "BURUNDI"
+    },
+    {
+      "value": "KHM",
+      "text": "CAMBODIA (KAMPUCHEA)"
+    },
+    {
+      "value": "CMR",
+      "text": "CAMEROON"
+    },
+    {
+      "value": "CAN",
+      "text": "CANADA"
+    },
+    {
+      "value": "CPV",
+      "text": "CAPE VERDE ISLANDS"
+    },
+    {
+      "value": "XCC",
+      "text": "CARRIBEAN COMMUNITY"
+    },
+    {
+      "value": "CYM",
+      "text": "CAYMAN ISLANDS"
+    },
+    {
+      "value": "CAF",
+      "text": "CENTRAL AFRICAN REPUBLIC"
+    },
+    {
+      "value": "TCD",
+      "text": "CHAD"
+    },
+    {
+      "value": "CHL",
+      "text": "CHILE"
+    },
+    {
+      "value": "CHN",
+      "text": "CHINA"
+    },
+    {
+      "value": "CXR",
+      "text": "CHRISTMAS ISLANDS"
+    },
+    {
+      "value": "CCK",
+      "text": "COCOS (KEELING) ISLANDS"
+    },
+    {
+      "value": "COL",
+      "text": "COLOMBIA"
+    },
+    {
+      "value": "COM",
+      "text": "COMOROS"
+    },
+    {
+      "value": "COG",
+      "text": "CONGO"
+    },
+    {
+      "value": "COD",
+      "text": "CONGO, DEMOCRATIC REPUBLIC OF THE (ZAIRE)"
+    },
+    {
+      "value": "COK",
+      "text": "COOK ISLANDS"
+    },
+    {
+      "value": "CRI",
+      "text": "COSTA RICA"
+    },
+    {
+      "value": "CIV",
+      "text": "COTE DIVOIRE"
+    },
+    {
+      "value": "HRV",
+      "text": "CROATIA -REPUBLIC OF CROATIA"
+    },
+    {
+      "value": "CUB",
+      "text": "CUBA"
+    },
+    {
+      "value": "CYP",
+      "text": "CYPRUS"
+    },
+    {
+      "value": "CZE",
+      "text": "CZECH REPUBLIC"
+    },
+    {
+      "value": "DNK",
+      "text": "DENMARK"
+    },
+    {
+      "value": "DJI",
+      "text": "DJIBOUTI"
+    },
+    {
+      "value": "DMA",
+      "text": "DOMINICA"
+    },
+    {
+      "value": "DOM",
+      "text": "DOMINICAN REPUBLIC"
+    },
+    {
+      "value": "TLS",
+      "text": "EAST TIMOR, DEMOCRATIC REPUBLIC OF"
+    },
+    {
+      "value": "ECU",
+      "text": "ECUADOR"
+    },
+    {
+      "value": "EGY",
+      "text": "EGYPT"
+    },
+    {
+      "value": "SLV",
+      "text": "EL SALVADOR"
+    },
+    {
+      "value": "GNQ",
+      "text": "EQUITORIAL GUINEA"
+    },
+    {
+      "value": "ERI",
+      "text": "ERITREA"
+    },
+    {
+      "value": "EST",
+      "text": "ESTONIA"
+    },
+    {
+      "value": "ETH",
+      "text": "ETHIOPIA"
+    },
+    {
+      "value": "FLK",
+      "text": "FALKLAND ISLANDS (MALVINAS)"
+    },
+    {
+      "value": "FRO",
+      "text": "FAROE ISLANDS"
+    },
+    {
+      "value": "FJI",
+      "text": "FIJI"
+    },
+    {
+      "value": "FIN",
+      "text": "FINLAND"
+    },
+    {
+      "value": "FRA",
+      "text": "FRANCE"
+    },
+    {
+      "value": "FXX",
+      "text": "FRANCE METROPOLITAN"
+    },
+    {
+      "value": "GUF",
+      "text": "FRENCH GUIANA"
+    },
+    {
+      "value": "ATF",
+      "text": "FRENCH SOUTHERN TERRITORIES"
+    },
+    {
+      "value": "GAB",
+      "text": "GABON"
+    },
+    {
+      "value": "GMB",
+      "text": "GAMBIA"
+    },
+    {
+      "value": "GEO",
+      "text": "GEORGIA"
+    },
+    {
+      "value": "DEU",
+      "text": "GERMANY"
+    },
+    {
+      "value": "GHA",
+      "text": "GHANA"
+    },
+    {
+      "value": "GIB",
+      "text": "GIBRALTAR"
+    },
+    {
+      "value": "GRC",
+      "text": "GREECE"
+    },
+    {
+      "value": "GRL",
+      "text": "GREENLAND"
+    },
+    {
+      "value": "GRD",
+      "text": "GRENADA"
+    },
+    {
+      "value": "GLP",
+      "text": "GUADELOUPE"
+    },
+    {
+      "value": "GUM",
+      "text": "GUAM"
+    },
+    {
+      "value": "GTM",
+      "text": "GUATEMALA"
+    },
+    {
+      "value": "GGY",
+      "text": "GUERNSEY"
+    },
+    {
+      "value": "GIN",
+      "text": "GUINEA"
+    },
+    {
+      "value": "GNB",
+      "text": "GUINEA BISSAU"
+    },
+    {
+      "value": "GUY",
+      "text": "GUYANA"
+    },
+    {
+      "value": "HTI",
+      "text": "HAITI"
+    },
+    {
+      "value": "HMD",
+      "text": "HEARD AND MCDONALD ISLANDS"
+    },
+    {
+      "value": "VAT",
+      "text": "HOLY SEE (VATICAN CITY STATE)"
+    },
+    {
+      "value": "HND",
+      "text": "HONDURAS"
+    },
+    {
+      "value": "HKG",
+      "text": "HONG KONG"
+    },
+    {
+      "value": "HUN",
+      "text": "HUNGARY"
+    },
+    {
+      "value": "ISL",
+      "text": "ICELAND"
+    },
+    {
+      "value": "IND",
+      "text": "INDIA"
+    },
+    {
+      "value": "IDN",
+      "text": "INDONESIA"
+    },
+    {
+      "value": "IRN",
+      "text": "IRAN"
+    },
+    {
+      "value": "IRQ",
+      "text": "IRAQ"
+    },
+    {
+      "value": "IRL",
+      "text": "IRELAND"
+    },
+    {
+      "value": "IMN",
+      "text": "ISLE OF MAN"
+    },
+    {
+      "value": "ISR",
+      "text": "ISRAEL"
+    },
+    {
+      "value": "ITA",
+      "text": "ITALY"
+    },
+    {
+      "value": "JAM",
+      "text": "JAMAICA"
+    },
+    {
+      "value": "JPN",
+      "text": "JAPAN"
+    },
+    {
+      "value": "JEY",
+      "text": "JERSEY"
+    },
+    {
+      "value": "JOR",
+      "text": "JORDAN"
+    },
+    {
+      "value": "KAZ",
+      "text": "KAZAKHSTAN"
+    },
+    {
+      "value": "KEN",
+      "text": "KENYA"
+    },
+    {
+      "value": "SWZ",
+      "text": "KINGDOM OF ESWATINI"
+    },
+    {
+      "value": "KIR",
+      "text": "KIRIBATI"
+    },
+    {
+      "value": "PRK",
+      "text": "KOREA, DEMOCRATIC PEOPLES REPUBLIC OF"
+    },
+    {
+      "value": "KOR",
+      "text": "KOREA, REPUBLIC OF"
+    },
+    {
+      "value": "KWT",
+      "text": "KUWAIT"
+    },
+    {
+      "value": "KGZ",
+      "text": "KYRGYZSTAN"
+    },
+    {
+      "value": "LAO",
+      "text": "LAOS"
+    },
+    {
+      "value": "LVA",
+      "text": "LATVIA"
+    },
+    {
+      "value": "LBN",
+      "text": "LEBANON"
+    },
+    {
+      "value": "LSO",
+      "text": "LESOTHO"
+    },
+    {
+      "value": "LBR",
+      "text": "LIBERIA"
+    },
+    {
+      "value": "LBY",
+      "text": "LIBYA"
+    },
+    {
+      "value": "LIE",
+      "text": "LIECHTENSTEIN"
+    },
+    {
+      "value": "LTU",
+      "text": "LITHUANIA"
+    },
+    {
+      "value": "LUX",
+      "text": "LUXEMBOURG"
+    },
+    {
+      "value": "MAC",
+      "text": "MACAU"
+    },
+    {
+      "value": "MDG",
+      "text": "MADAGASCAR"
+    },
+    {
+      "value": "MWI",
+      "text": "MALAWI"
+    },
+    {
+      "value": "MYS",
+      "text": "MALAYSIA"
+    },
+    {
+      "value": "MDV",
+      "text": "MALDIVES"
+    },
+    {
+      "value": "MLI",
+      "text": "MALI"
+    },
+    {
+      "value": "MLT",
+      "text": "MALTA"
+    },
+    {
+      "value": "MHL",
+      "text": "MARSHALL ISLANDS"
+    },
+    {
+      "value": "MTQ",
+      "text": "MARTINIQUE"
+    },
+    {
+      "value": "MRT",
+      "text": "MAURITANIA"
+    },
+    {
+      "value": "MUS",
+      "text": "MAURITIUS"
+    },
+    {
+      "value": "MYT",
+      "text": "MAYOTTE"
+    },
+    {
+      "value": "MEX",
+      "text": "MEXICO"
+    },
+    {
+      "value": "FSM",
+      "text": "MICRONESIA, FEDERATED STATES OF"
+    },
+    {
+      "value": "MDA",
+      "text": "MOLDOVA, REPUBLIC OF"
+    },
+    {
+      "value": "MCO",
+      "text": "MONACO"
+    },
+    {
+      "value": "MNG",
+      "text": "MONGOLIA"
+    },
+    {
+      "value": "MNE",
+      "text": "MONTENEGRO"
+    },
+    {
+      "value": "MSR",
+      "text": "MONTSERRAT"
+    },
+    {
+      "value": "MAR",
+      "text": "MOROCCO"
+    },
+    {
+      "value": "MOZ",
+      "text": "MOZAMBIQUE"
+    },
+    {
+      "value": "MMR",
+      "text": "MYANMAR (BURMA)"
+    },
+    {
+      "value": "NAM",
+      "text": "NAMIBIA"
+    },
+    {
+      "value": "NRU",
+      "text": "NAURU"
+    },
+    {
+      "value": "NPL",
+      "text": "NEPAL"
+    },
+    {
+      "value": "NLD",
+      "text": "NETHERLANDS"
+    },
+    {
+      "value": "ANT",
+      "text": "NETHERLANDS ANTILLES"
+    },
+    {
+      "value": "NTZ",
+      "text": "NEUTRAL ZONE"
+    },
+    {
+      "value": "NCL",
+      "text": "NEW CALEDONIA"
+    },
+    {
+      "value": "NZL",
+      "text": "NEW ZEALAND"
+    },
+    {
+      "value": "NIC",
+      "text": "NICARAGUA"
+    },
+    {
+      "value": "NER",
+      "text": "NIGER"
+    },
+    {
+      "value": "NGA",
+      "text": "NIGERIA"
+    },
+    {
+      "value": "NIU",
+      "text": "NIUE"
+    },
+    {
+      "value": "NFK",
+      "text": "NORFOLK ISLAND"
+    },
+    {
+      "value": "MNP",
+      "text": "NORTHERN MARIANA ISLANDS"
+    },
+    {
+      "value": "NOR",
+      "text": "NORWAY"
+    },
+    {
+      "value": "OMN",
+      "text": "OMAN"
+    },
+    {
+      "value": "PAK",
+      "text": "PAKISTAN"
+    },
+    {
+      "value": "PLW",
+      "text": "PALAU"
+    },
+    {
+      "value": "PSE",
+      "text": "PALESTINE"
+    },
+    {
+      "value": "PAN",
+      "text": "PANAMA"
+    },
+    {
+      "value": "PNG",
+      "text": "PAPUA NEW GUINEA"
+    },
+    {
+      "value": "PRY",
+      "text": "PARAGUAY"
+    },
+    {
+      "value": "XXX",
+      "text": "PERSON OF UNSPECIFIED NATIONALITY"
+    },
+    {
+      "value": "PER",
+      "text": "PERU"
+    },
+    {
+      "value": "PHL",
+      "text": "PHILIPPINES"
+    },
+    {
+      "value": "PCN",
+      "text": "PITCAIRN"
+    },
+    {
+      "value": "POL",
+      "text": "POLAND"
+    },
+    {
+      "value": "PRT",
+      "text": "PORTUGAL"
+    },
+    {
+      "value": "PRI",
+      "text": "PUERTO RICO"
+    },
+    {
+      "value": "QAT",
+      "text": "QATAR"
+    },
+    {
+      "value": "XXB",
+      "text": "REFUGEE"
+    },
+    {
+      "value": "XXC",
+      "text": "REFUGEE (NON-CONVENTIONAL) OTHER THAN XXB"
+    },
+    {
+      "value": "MKD",
+      "text": "REPUBLIC OF NORTH MACEDONIA"
+    },
+    {
+      "value": "UNK",
+      "text": "RESIDENT OF KOSOVO (UNMIK)"
+    },
+    {
+      "value": "REU",
+      "text": "REUNION ISLANDS"
+    },
+    {
+      "value": "ROU",
+      "text": "ROMANIA"
+    },
+    {
+      "value": "RUS",
+      "text": "RUSSIAN FEDERATION"
+    },
+    {
+      "value": "RWA",
+      "text": "RWANDA"
+    },
+    {
+      "value": "BLM",
+      "text": "SAINT BARTHELEMY"
+    },
+    {
+      "value": "SHN",
+      "text": "SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+    },
+    {
+      "value": "KNA",
+      "text": "SAINT KITTS AND NEVIS"
+    },
+    {
+      "value": "LCA",
+      "text": "SAINT LUCIA"
+    },
+    {
+      "value": "SPM",
+      "text": "SAINT PIERRE AND MIQUELON"
+    },
+    {
+      "value": "VCT",
+      "text": "SAINT VINCENT AND THE GRENADINES"
+    },
+    {
+      "value": "WSM",
+      "text": "SAMOA"
+    },
+    {
+      "value": "SMR",
+      "text": "SAN MARINO"
+    },
+    {
+      "value": "STP",
+      "text": "SAO TOME AND PRINCIPE"
+    },
+    {
+      "value": "SAU",
+      "text": "SAUDI ARABIA"
+    },
+    {
+      "value": "SEN",
+      "text": "SENEGAL"
+    },
+    {
+      "value": "SRB",
+      "text": "SERBIA"
+    },
+    {
+      "value": "SYC",
+      "text": "SEYCHELLES"
+    },
+    {
+      "value": "SLE",
+      "text": "SIERRA LEONE"
+    },
+    {
+      "value": "SGP",
+      "text": "SINGAPORE"
+    },
+    {
+      "value": "SVK",
+      "text": "SLOVAK REPUBLIC"
+    },
+    {
+      "value": "SVN",
+      "text": "SLOVENIA"
+    },
+    {
+      "value": "SLB",
+      "text": "SOLOMON ISLANDS"
+    },
+    {
+      "value": "SOM",
+      "text": "SOMALIA"
+    },
+    {
+      "value": "ZAF",
+      "text": "SOUTH AFRICA"
+    },
+    {
+      "value": "SGS",
+      "text": "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS"
+    },
+    {
+      "value": "SSD",
+      "text": "SOUTH SUDAN"
+    },
+    {
+      "value": "XOM",
+      "text": "SOVEREIGN MILITARY ORDER OF MALTA"
+    },
+    {
+      "value": "ESP",
+      "text": "SPAIN"
+    },
+    {
+      "value": "LKA",
+      "text": "SRI LANKA"
+    },
+    {
+      "value": "XXA",
+      "text": "STATELESS PERSON"
+    },
+    {
+      "value": "SDN",
+      "text": "SUDAN"
+    },
+    {
+      "value": "SUR",
+      "text": "SURINAME"
+    },
+    {
+      "value": "SJM",
+      "text": "SVALBARD AND JAN MAYEN ISLANDS"
+    },
+    {
+      "value": "SWE",
+      "text": "SWEDEN"
+    },
+    {
+      "value": "CHE",
+      "text": "SWITZERLAND"
+    },
+    {
+      "value": "SYR",
+      "text": "SYRIA"
+    },
+    {
+      "value": "TWN",
+      "text": "TAIWAN"
+    },
+    {
+      "value": "TJK",
+      "text": "TAJIKISTAN"
+    },
+    {
+      "value": "TZA",
+      "text": "TANZANIA"
+    },
+    {
+      "value": "THA",
+      "text": "THAILAND"
+    },
+    {
+      "value": "TBT",
+      "text": "TIBETAN ORIGIN"
+    },
+    {
+      "value": "TGO",
+      "text": "TOGO"
+    },
+    {
+      "value": "TKL",
+      "text": "TOKELAU"
+    },
+    {
+      "value": "TON",
+      "text": "TONGA"
+    },
+    {
+      "value": "TTO",
+      "text": "TRINIDAD AND TOBAGO"
+    },
+    {
+      "value": "TUN",
+      "text": "TUNISIA"
+    },
+    {
+      "value": "TUR",
+      "text": "TURKEY"
+    },
+    {
+      "value": "TKM",
+      "text": "TURKMENISTAN"
+    },
+    {
+      "value": "TCA",
+      "text": "TURKS AND CAICOS ISLANDS"
+    },
+    {
+      "value": "TUV",
+      "text": "TUVALU"
+    },
+    {
+      "value": "UGA",
+      "text": "UGANDA"
+    },
+    {
+      "value": "GBD",
+      "text": "UK BRITISH DEPENDENT TERRITORIES CITIZEN"
+    },
+    {
+      "value": "GBO",
+      "text": "UK BRITISH OVERSEAS CITIZEN"
+    },
+    {
+      "value": "GBN",
+      "text": "UK BRITISH OVERSEAS NATIONAL"
+    },
+    {
+      "value": "GBP",
+      "text": "UK BRITISH PROTECTED PERSON"
+    },
+    {
+      "value": "GBS",
+      "text": "UK BRITISH SUBJECT"
+    },
+    {
+      "value": "UKR",
+      "text": "UKRAINE"
+    },
+    {
+      "value": "ARE",
+      "text": "UNITED ARAB EMIRATES"
+    },
+    {
+      "value": "GBR",
+      "text": "UNITED KINGDOM"
+    },
+    {
+      "value": "UNO",
+      "text": "UNITED NATIONS ORGANIZATION"
+    },
+    {
+      "value": "UNA",
+      "text": "UNITED NATIONS SPECIALIZED AGENCY"
+    },
+    {
+      "value": "UMI",
+      "text": "UNITED STATES MINOR OUTLYING ISLANDS"
+    },
+    {
+      "value": "USA",
+      "text": "UNITED STATES OF AMERICA"
+    },
+    {
+      "value": "URY",
+      "text": "URUGUAY"
+    },
+    {
+      "value": "UZB",
+      "text": "UZBEKISTAN"
+    },
+    {
+      "value": "VUT",
+      "text": "VANUATU (NEW HEBRIDES)"
+    },
+    {
+      "value": "VEN",
+      "text": "VENEZUELA"
+    },
+    {
+      "value": "VNM",
+      "text": "VIETNAM"
+    },
+    {
+      "value": "VGB",
+      "text": "VIRGIN ISLANDS (BRITISH)"
+    },
+    {
+      "value": "VIR",
+      "text": "VIRGIN ISLANDS (US)"
+    },
+    {
+      "value": "WLF",
+      "text": "WALLIS AND FUTUNA ISLANDS"
+    },
+    {
+      "value": "ESH",
+      "text": "WESTERN SAHARA"
+    },
+    {
+      "value": "YEM",
+      "text": "YEMEN"
+    },
+    {
+      "value": "YUG",
+      "text": "YUGOSLAVIA"
+    },
+    {
+      "value": "ZMB",
+      "text": "ZAMBIA"
+    },
+    {
+      "value": "ZWE",
+      "text": "ZIMBABWE"
+    }
+  ],
+  "applicant_refstate": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "1",
+      "text": "ANDAMAN AND NICOBAR ISLANDS"
+    },
+    {
+      "value": "2",
+      "text": "ANDHRA PRADESH"
+    },
+    {
+      "value": "3",
+      "text": "ARUNACHAL PRADESH"
+    },
+    {
+      "value": "4",
+      "text": "ASSAM"
+    },
+    {
+      "value": "5",
+      "text": "BIHAR"
+    },
+    {
+      "value": "34",
+      "text": "CHANDIGARH"
+    },
+    {
+      "value": "6",
+      "text": "CHHATTISGARH"
+    },
+    {
+      "value": "39",
+      "text": "DADRA AND NAGAR HAVELI AND DAMAN AND DIU"
+    },
+    {
+      "value": "8",
+      "text": "DELHI"
+    },
+    {
+      "value": "9",
+      "text": "GOA"
+    },
+    {
+      "value": "10",
+      "text": "GUJARAT"
+    },
+    {
+      "value": "11",
+      "text": "HARYANA"
+    },
+    {
+      "value": "12",
+      "text": "HIMACHAL PRADESH"
+    },
+    {
+      "value": "13",
+      "text": "JAMMU AND KASHMIR"
+    },
+    {
+      "value": "14",
+      "text": "JHARKHAND"
+    },
+    {
+      "value": "15",
+      "text": "KARNATAKA"
+    },
+    {
+      "value": "16",
+      "text": "KERALA"
+    },
+    {
+      "value": "38",
+      "text": "LADAKH"
+    },
+    {
+      "value": "36",
+      "text": "LAKSHADWEEP"
+    },
+    {
+      "value": "17",
+      "text": "MADHYA PRADESH"
+    },
+    {
+      "value": "18",
+      "text": "MAHARASHTRA"
+    },
+    {
+      "value": "19",
+      "text": "MANIPUR"
+    },
+    {
+      "value": "20",
+      "text": "MEGHALAYA"
+    },
+    {
+      "value": "21",
+      "text": "MIZORAM"
+    },
+    {
+      "value": "22",
+      "text": "NAGALAND"
+    },
+    {
+      "value": "23",
+      "text": "ODISHA"
+    },
+    {
+      "value": "24",
+      "text": "PUDUCHERRY"
+    },
+    {
+      "value": "25",
+      "text": "PUNJAB"
+    },
+    {
+      "value": "26",
+      "text": "RAJASTHAN"
+    },
+    {
+      "value": "27",
+      "text": "SIKKIM"
+    },
+    {
+      "value": "28",
+      "text": "TAMIL NADU"
+    },
+    {
+      "value": "37",
+      "text": "TELANGANA"
+    },
+    {
+      "value": "29",
+      "text": "TRIPURA"
+    },
+    {
+      "value": "31",
+      "text": "UTTARAKHAND"
+    },
+    {
+      "value": "30",
+      "text": "UTTAR PRADESH"
+    },
+    {
+      "value": "32",
+      "text": "WEST BENGAL"
+    }
+  ],
+  "passport_issue_country": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "AFG",
+      "text": "AFGHANISTAN"
+    },
+    {
+      "value": "ALA",
+      "text": "ALAND ISLANDS"
+    },
+    {
+      "value": "ALB",
+      "text": "ALBANIA"
+    },
+    {
+      "value": "DZA",
+      "text": "ALGERIA"
+    },
+    {
+      "value": "ASM",
+      "text": "AMERICAN SAMOA"
+    },
+    {
+      "value": "AND",
+      "text": "ANDORRA"
+    },
+    {
+      "value": "AGO",
+      "text": "ANGOLA"
+    },
+    {
+      "value": "AIA",
+      "text": "ANGUILLA"
+    },
+    {
+      "value": "ATA",
+      "text": "ANTARCTICA"
+    },
+    {
+      "value": "ATG",
+      "text": "ANTIGUA AND BARBUDA"
+    },
+    {
+      "value": "ARG",
+      "text": "ARGENTINA"
+    },
+    {
+      "value": "ARM",
+      "text": "ARMENIA"
+    },
+    {
+      "value": "ABW",
+      "text": "ARUBA"
+    },
+    {
+      "value": "AUS",
+      "text": "AUSTRALIA"
+    },
+    {
+      "value": "AUT",
+      "text": "AUSTRIA"
+    },
+    {
+      "value": "AZE",
+      "text": "AZERBAIJAN"
+    },
+    {
+      "value": "BHS",
+      "text": "BAHAMAS"
+    },
+    {
+      "value": "BHR",
+      "text": "BAHRAIN"
+    },
+    {
+      "value": "BGD",
+      "text": "BANGLADESH"
+    },
+    {
+      "value": "BRB",
+      "text": "BARBADOS"
+    },
+    {
+      "value": "BLR",
+      "text": "BELARUS"
+    },
+    {
+      "value": "BEL",
+      "text": "BELGIUM"
+    },
+    {
+      "value": "BLZ",
+      "text": "BELIZE"
+    },
+    {
+      "value": "BEN",
+      "text": "BENIN (DAHOMEY)"
+    },
+    {
+      "value": "BMU",
+      "text": "BERMUDA"
+    },
+    {
+      "value": "BTN",
+      "text": "BHUTAN"
+    },
+    {
+      "value": "BOL",
+      "text": "BOLIVIA"
+    },
+    {
+      "value": "BIH",
+      "text": "BOSNIA AND HERZEGOVINA"
+    },
+    {
+      "value": "BWA",
+      "text": "BOTSWANA"
+    },
+    {
+      "value": "BVT",
+      "text": "BOUVET ISLAND"
+    },
+    {
+      "value": "BRA",
+      "text": "BRAZIL"
+    },
+    {
+      "value": "IOT",
+      "text": "BRITISH INDIAN OCEAN TERRITORY"
+    },
+    {
+      "value": "BRN",
+      "text": "BRUNEI DARUSSALAM"
+    },
+    {
+      "value": "BGR",
+      "text": "BULGARIA"
+    },
+    {
+      "value": "BFA",
+      "text": "BURKINA FASO ( UPPER VOLTA)"
+    },
+    {
+      "value": "BDI",
+      "text": "BURUNDI"
+    },
+    {
+      "value": "KHM",
+      "text": "CAMBODIA (KAMPUCHEA)"
+    },
+    {
+      "value": "CMR",
+      "text": "CAMEROON"
+    },
+    {
+      "value": "CAN",
+      "text": "CANADA"
+    },
+    {
+      "value": "CPV",
+      "text": "CAPE VERDE ISLANDS"
+    },
+    {
+      "value": "XCC",
+      "text": "CARRIBEAN COMMUNITY"
+    },
+    {
+      "value": "CYM",
+      "text": "CAYMAN ISLANDS"
+    },
+    {
+      "value": "CAF",
+      "text": "CENTRAL AFRICAN REPUBLIC"
+    },
+    {
+      "value": "TCD",
+      "text": "CHAD"
+    },
+    {
+      "value": "CHL",
+      "text": "CHILE"
+    },
+    {
+      "value": "CHN",
+      "text": "CHINA"
+    },
+    {
+      "value": "CXR",
+      "text": "CHRISTMAS ISLANDS"
+    },
+    {
+      "value": "CCK",
+      "text": "COCOS (KEELING) ISLANDS"
+    },
+    {
+      "value": "COL",
+      "text": "COLOMBIA"
+    },
+    {
+      "value": "COM",
+      "text": "COMOROS"
+    },
+    {
+      "value": "COG",
+      "text": "CONGO"
+    },
+    {
+      "value": "COD",
+      "text": "CONGO, DEMOCRATIC REPUBLIC OF THE (ZAIRE)"
+    },
+    {
+      "value": "COK",
+      "text": "COOK ISLANDS"
+    },
+    {
+      "value": "CRI",
+      "text": "COSTA RICA"
+    },
+    {
+      "value": "CIV",
+      "text": "COTE DIVOIRE"
+    },
+    {
+      "value": "HRV",
+      "text": "CROATIA -REPUBLIC OF CROATIA"
+    },
+    {
+      "value": "CUB",
+      "text": "CUBA"
+    },
+    {
+      "value": "CYP",
+      "text": "CYPRUS"
+    },
+    {
+      "value": "CZE",
+      "text": "CZECH REPUBLIC"
+    },
+    {
+      "value": "DNK",
+      "text": "DENMARK"
+    },
+    {
+      "value": "DJI",
+      "text": "DJIBOUTI"
+    },
+    {
+      "value": "DMA",
+      "text": "DOMINICA"
+    },
+    {
+      "value": "DOM",
+      "text": "DOMINICAN REPUBLIC"
+    },
+    {
+      "value": "TLS",
+      "text": "EAST TIMOR, DEMOCRATIC REPUBLIC OF"
+    },
+    {
+      "value": "ECU",
+      "text": "ECUADOR"
+    },
+    {
+      "value": "EGY",
+      "text": "EGYPT"
+    },
+    {
+      "value": "SLV",
+      "text": "EL SALVADOR"
+    },
+    {
+      "value": "GNQ",
+      "text": "EQUITORIAL GUINEA"
+    },
+    {
+      "value": "ERI",
+      "text": "ERITREA"
+    },
+    {
+      "value": "EST",
+      "text": "ESTONIA"
+    },
+    {
+      "value": "ETH",
+      "text": "ETHIOPIA"
+    },
+    {
+      "value": "FLK",
+      "text": "FALKLAND ISLANDS (MALVINAS)"
+    },
+    {
+      "value": "FRO",
+      "text": "FAROE ISLANDS"
+    },
+    {
+      "value": "FJI",
+      "text": "FIJI"
+    },
+    {
+      "value": "FIN",
+      "text": "FINLAND"
+    },
+    {
+      "value": "FRA",
+      "text": "FRANCE"
+    },
+    {
+      "value": "FXX",
+      "text": "FRANCE METROPOLITAN"
+    },
+    {
+      "value": "GUF",
+      "text": "FRENCH GUIANA"
+    },
+    {
+      "value": "ATF",
+      "text": "FRENCH SOUTHERN TERRITORIES"
+    },
+    {
+      "value": "GAB",
+      "text": "GABON"
+    },
+    {
+      "value": "GMB",
+      "text": "GAMBIA"
+    },
+    {
+      "value": "GEO",
+      "text": "GEORGIA"
+    },
+    {
+      "value": "DEU",
+      "text": "GERMANY"
+    },
+    {
+      "value": "GHA",
+      "text": "GHANA"
+    },
+    {
+      "value": "GIB",
+      "text": "GIBRALTAR"
+    },
+    {
+      "value": "GRC",
+      "text": "GREECE"
+    },
+    {
+      "value": "GRL",
+      "text": "GREENLAND"
+    },
+    {
+      "value": "GRD",
+      "text": "GRENADA"
+    },
+    {
+      "value": "GLP",
+      "text": "GUADELOUPE"
+    },
+    {
+      "value": "GUM",
+      "text": "GUAM"
+    },
+    {
+      "value": "GTM",
+      "text": "GUATEMALA"
+    },
+    {
+      "value": "GGY",
+      "text": "GUERNSEY"
+    },
+    {
+      "value": "GIN",
+      "text": "GUINEA"
+    },
+    {
+      "value": "GNB",
+      "text": "GUINEA BISSAU"
+    },
+    {
+      "value": "GUY",
+      "text": "GUYANA"
+    },
+    {
+      "value": "HTI",
+      "text": "HAITI"
+    },
+    {
+      "value": "HMD",
+      "text": "HEARD AND MCDONALD ISLANDS"
+    },
+    {
+      "value": "VAT",
+      "text": "HOLY SEE (VATICAN CITY STATE)"
+    },
+    {
+      "value": "HND",
+      "text": "HONDURAS"
+    },
+    {
+      "value": "HKG",
+      "text": "HONG KONG"
+    },
+    {
+      "value": "HUN",
+      "text": "HUNGARY"
+    },
+    {
+      "value": "ISL",
+      "text": "ICELAND"
+    },
+    {
+      "value": "IND",
+      "text": "INDIA"
+    },
+    {
+      "value": "IDN",
+      "text": "INDONESIA"
+    },
+    {
+      "value": "IRN",
+      "text": "IRAN"
+    },
+    {
+      "value": "IRQ",
+      "text": "IRAQ"
+    },
+    {
+      "value": "IRL",
+      "text": "IRELAND"
+    },
+    {
+      "value": "IMN",
+      "text": "ISLE OF MAN"
+    },
+    {
+      "value": "ISR",
+      "text": "ISRAEL"
+    },
+    {
+      "value": "ITA",
+      "text": "ITALY"
+    },
+    {
+      "value": "JAM",
+      "text": "JAMAICA"
+    },
+    {
+      "value": "JPN",
+      "text": "JAPAN"
+    },
+    {
+      "value": "JEY",
+      "text": "JERSEY"
+    },
+    {
+      "value": "JOR",
+      "text": "JORDAN"
+    },
+    {
+      "value": "KAZ",
+      "text": "KAZAKHSTAN"
+    },
+    {
+      "value": "KEN",
+      "text": "KENYA"
+    },
+    {
+      "value": "SWZ",
+      "text": "KINGDOM OF ESWATINI"
+    },
+    {
+      "value": "KIR",
+      "text": "KIRIBATI"
+    },
+    {
+      "value": "PRK",
+      "text": "KOREA, DEMOCRATIC PEOPLES REPUBLIC OF"
+    },
+    {
+      "value": "KOR",
+      "text": "KOREA, REPUBLIC OF"
+    },
+    {
+      "value": "KWT",
+      "text": "KUWAIT"
+    },
+    {
+      "value": "KGZ",
+      "text": "KYRGYZSTAN"
+    },
+    {
+      "value": "LAO",
+      "text": "LAOS"
+    },
+    {
+      "value": "LVA",
+      "text": "LATVIA"
+    },
+    {
+      "value": "LBN",
+      "text": "LEBANON"
+    },
+    {
+      "value": "LSO",
+      "text": "LESOTHO"
+    },
+    {
+      "value": "LBR",
+      "text": "LIBERIA"
+    },
+    {
+      "value": "LBY",
+      "text": "LIBYA"
+    },
+    {
+      "value": "LIE",
+      "text": "LIECHTENSTEIN"
+    },
+    {
+      "value": "LTU",
+      "text": "LITHUANIA"
+    },
+    {
+      "value": "LUX",
+      "text": "LUXEMBOURG"
+    },
+    {
+      "value": "MAC",
+      "text": "MACAU"
+    },
+    {
+      "value": "MDG",
+      "text": "MADAGASCAR"
+    },
+    {
+      "value": "MWI",
+      "text": "MALAWI"
+    },
+    {
+      "value": "MYS",
+      "text": "MALAYSIA"
+    },
+    {
+      "value": "MDV",
+      "text": "MALDIVES"
+    },
+    {
+      "value": "MLI",
+      "text": "MALI"
+    },
+    {
+      "value": "MLT",
+      "text": "MALTA"
+    },
+    {
+      "value": "MHL",
+      "text": "MARSHALL ISLANDS"
+    },
+    {
+      "value": "MTQ",
+      "text": "MARTINIQUE"
+    },
+    {
+      "value": "MRT",
+      "text": "MAURITANIA"
+    },
+    {
+      "value": "MUS",
+      "text": "MAURITIUS"
+    },
+    {
+      "value": "MYT",
+      "text": "MAYOTTE"
+    },
+    {
+      "value": "MEX",
+      "text": "MEXICO"
+    },
+    {
+      "value": "FSM",
+      "text": "MICRONESIA, FEDERATED STATES OF"
+    },
+    {
+      "value": "MDA",
+      "text": "MOLDOVA, REPUBLIC OF"
+    },
+    {
+      "value": "MCO",
+      "text": "MONACO"
+    },
+    {
+      "value": "MNG",
+      "text": "MONGOLIA"
+    },
+    {
+      "value": "MNE",
+      "text": "MONTENEGRO"
+    },
+    {
+      "value": "MSR",
+      "text": "MONTSERRAT"
+    },
+    {
+      "value": "MAR",
+      "text": "MOROCCO"
+    },
+    {
+      "value": "MOZ",
+      "text": "MOZAMBIQUE"
+    },
+    {
+      "value": "MMR",
+      "text": "MYANMAR (BURMA)"
+    },
+    {
+      "value": "NAM",
+      "text": "NAMIBIA"
+    },
+    {
+      "value": "NRU",
+      "text": "NAURU"
+    },
+    {
+      "value": "NPL",
+      "text": "NEPAL"
+    },
+    {
+      "value": "NLD",
+      "text": "NETHERLANDS"
+    },
+    {
+      "value": "ANT",
+      "text": "NETHERLANDS ANTILLES"
+    },
+    {
+      "value": "NTZ",
+      "text": "NEUTRAL ZONE"
+    },
+    {
+      "value": "NCL",
+      "text": "NEW CALEDONIA"
+    },
+    {
+      "value": "NZL",
+      "text": "NEW ZEALAND"
+    },
+    {
+      "value": "NIC",
+      "text": "NICARAGUA"
+    },
+    {
+      "value": "NER",
+      "text": "NIGER"
+    },
+    {
+      "value": "NGA",
+      "text": "NIGERIA"
+    },
+    {
+      "value": "NIU",
+      "text": "NIUE"
+    },
+    {
+      "value": "NFK",
+      "text": "NORFOLK ISLAND"
+    },
+    {
+      "value": "MNP",
+      "text": "NORTHERN MARIANA ISLANDS"
+    },
+    {
+      "value": "NOR",
+      "text": "NORWAY"
+    },
+    {
+      "value": "OMN",
+      "text": "OMAN"
+    },
+    {
+      "value": "PAK",
+      "text": "PAKISTAN"
+    },
+    {
+      "value": "PLW",
+      "text": "PALAU"
+    },
+    {
+      "value": "PSE",
+      "text": "PALESTINE"
+    },
+    {
+      "value": "PAN",
+      "text": "PANAMA"
+    },
+    {
+      "value": "PNG",
+      "text": "PAPUA NEW GUINEA"
+    },
+    {
+      "value": "PRY",
+      "text": "PARAGUAY"
+    },
+    {
+      "value": "XXX",
+      "text": "PERSON OF UNSPECIFIED NATIONALITY"
+    },
+    {
+      "value": "PER",
+      "text": "PERU"
+    },
+    {
+      "value": "PHL",
+      "text": "PHILIPPINES"
+    },
+    {
+      "value": "PCN",
+      "text": "PITCAIRN"
+    },
+    {
+      "value": "POL",
+      "text": "POLAND"
+    },
+    {
+      "value": "PRT",
+      "text": "PORTUGAL"
+    },
+    {
+      "value": "PRI",
+      "text": "PUERTO RICO"
+    },
+    {
+      "value": "QAT",
+      "text": "QATAR"
+    },
+    {
+      "value": "XXB",
+      "text": "REFUGEE"
+    },
+    {
+      "value": "XXC",
+      "text": "REFUGEE (NON-CONVENTIONAL) OTHER THAN XXB"
+    },
+    {
+      "value": "MKD",
+      "text": "REPUBLIC OF NORTH MACEDONIA"
+    },
+    {
+      "value": "UNK",
+      "text": "RESIDENT OF KOSOVO (UNMIK)"
+    },
+    {
+      "value": "REU",
+      "text": "REUNION ISLANDS"
+    },
+    {
+      "value": "ROU",
+      "text": "ROMANIA"
+    },
+    {
+      "value": "RUS",
+      "text": "RUSSIAN FEDERATION"
+    },
+    {
+      "value": "RWA",
+      "text": "RWANDA"
+    },
+    {
+      "value": "BLM",
+      "text": "SAINT BARTHELEMY"
+    },
+    {
+      "value": "SHN",
+      "text": "SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+    },
+    {
+      "value": "KNA",
+      "text": "SAINT KITTS AND NEVIS"
+    },
+    {
+      "value": "LCA",
+      "text": "SAINT LUCIA"
+    },
+    {
+      "value": "SPM",
+      "text": "SAINT PIERRE AND MIQUELON"
+    },
+    {
+      "value": "VCT",
+      "text": "SAINT VINCENT AND THE GRENADINES"
+    },
+    {
+      "value": "WSM",
+      "text": "SAMOA"
+    },
+    {
+      "value": "SMR",
+      "text": "SAN MARINO"
+    },
+    {
+      "value": "STP",
+      "text": "SAO TOME AND PRINCIPE"
+    },
+    {
+      "value": "SAU",
+      "text": "SAUDI ARABIA"
+    },
+    {
+      "value": "SEN",
+      "text": "SENEGAL"
+    },
+    {
+      "value": "SRB",
+      "text": "SERBIA"
+    },
+    {
+      "value": "SYC",
+      "text": "SEYCHELLES"
+    },
+    {
+      "value": "SLE",
+      "text": "SIERRA LEONE"
+    },
+    {
+      "value": "SGP",
+      "text": "SINGAPORE"
+    },
+    {
+      "value": "SVK",
+      "text": "SLOVAK REPUBLIC"
+    },
+    {
+      "value": "SVN",
+      "text": "SLOVENIA"
+    },
+    {
+      "value": "SLB",
+      "text": "SOLOMON ISLANDS"
+    },
+    {
+      "value": "SOM",
+      "text": "SOMALIA"
+    },
+    {
+      "value": "ZAF",
+      "text": "SOUTH AFRICA"
+    },
+    {
+      "value": "SGS",
+      "text": "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS"
+    },
+    {
+      "value": "SSD",
+      "text": "SOUTH SUDAN"
+    },
+    {
+      "value": "XOM",
+      "text": "SOVEREIGN MILITARY ORDER OF MALTA"
+    },
+    {
+      "value": "ESP",
+      "text": "SPAIN"
+    },
+    {
+      "value": "LKA",
+      "text": "SRI LANKA"
+    },
+    {
+      "value": "XXA",
+      "text": "STATELESS PERSON"
+    },
+    {
+      "value": "SDN",
+      "text": "SUDAN"
+    },
+    {
+      "value": "SUR",
+      "text": "SURINAME"
+    },
+    {
+      "value": "SJM",
+      "text": "SVALBARD AND JAN MAYEN ISLANDS"
+    },
+    {
+      "value": "SWE",
+      "text": "SWEDEN"
+    },
+    {
+      "value": "CHE",
+      "text": "SWITZERLAND"
+    },
+    {
+      "value": "SYR",
+      "text": "SYRIA"
+    },
+    {
+      "value": "TWN",
+      "text": "TAIWAN"
+    },
+    {
+      "value": "TJK",
+      "text": "TAJIKISTAN"
+    },
+    {
+      "value": "TZA",
+      "text": "TANZANIA"
+    },
+    {
+      "value": "THA",
+      "text": "THAILAND"
+    },
+    {
+      "value": "TBT",
+      "text": "TIBETAN ORIGIN"
+    },
+    {
+      "value": "TGO",
+      "text": "TOGO"
+    },
+    {
+      "value": "TKL",
+      "text": "TOKELAU"
+    },
+    {
+      "value": "TON",
+      "text": "TONGA"
+    },
+    {
+      "value": "TTO",
+      "text": "TRINIDAD AND TOBAGO"
+    },
+    {
+      "value": "TUN",
+      "text": "TUNISIA"
+    },
+    {
+      "value": "TUR",
+      "text": "TURKEY"
+    },
+    {
+      "value": "TKM",
+      "text": "TURKMENISTAN"
+    },
+    {
+      "value": "TCA",
+      "text": "TURKS AND CAICOS ISLANDS"
+    },
+    {
+      "value": "TUV",
+      "text": "TUVALU"
+    },
+    {
+      "value": "UGA",
+      "text": "UGANDA"
+    },
+    {
+      "value": "GBD",
+      "text": "UK BRITISH DEPENDENT TERRITORIES CITIZEN"
+    },
+    {
+      "value": "GBO",
+      "text": "UK BRITISH OVERSEAS CITIZEN"
+    },
+    {
+      "value": "GBN",
+      "text": "UK BRITISH OVERSEAS NATIONAL"
+    },
+    {
+      "value": "GBP",
+      "text": "UK BRITISH PROTECTED PERSON"
+    },
+    {
+      "value": "GBS",
+      "text": "UK BRITISH SUBJECT"
+    },
+    {
+      "value": "UKR",
+      "text": "UKRAINE"
+    },
+    {
+      "value": "ARE",
+      "text": "UNITED ARAB EMIRATES"
+    },
+    {
+      "value": "GBR",
+      "text": "UNITED KINGDOM"
+    },
+    {
+      "value": "UNO",
+      "text": "UNITED NATIONS ORGANIZATION"
+    },
+    {
+      "value": "UNA",
+      "text": "UNITED NATIONS SPECIALIZED AGENCY"
+    },
+    {
+      "value": "UMI",
+      "text": "UNITED STATES MINOR OUTLYING ISLANDS"
+    },
+    {
+      "value": "USA",
+      "text": "UNITED STATES OF AMERICA"
+    },
+    {
+      "value": "URY",
+      "text": "URUGUAY"
+    },
+    {
+      "value": "UZB",
+      "text": "UZBEKISTAN"
+    },
+    {
+      "value": "VUT",
+      "text": "VANUATU (NEW HEBRIDES)"
+    },
+    {
+      "value": "VEN",
+      "text": "VENEZUELA"
+    },
+    {
+      "value": "VNM",
+      "text": "VIETNAM"
+    },
+    {
+      "value": "VGB",
+      "text": "VIRGIN ISLANDS (BRITISH)"
+    },
+    {
+      "value": "VIR",
+      "text": "VIRGIN ISLANDS (US)"
+    },
+    {
+      "value": "WLF",
+      "text": "WALLIS AND FUTUNA ISLANDS"
+    },
+    {
+      "value": "ESH",
+      "text": "WESTERN SAHARA"
+    },
+    {
+      "value": "YEM",
+      "text": "YEMEN"
+    },
+    {
+      "value": "YUG",
+      "text": "YUGOSLAVIA"
+    },
+    {
+      "value": "ZMB",
+      "text": "ZAMBIA"
+    },
+    {
+      "value": "ZWE",
+      "text": "ZIMBABWE"
+    }
+  ],
+  "visa_issue_country": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "AFG",
+      "text": "AFGHANISTAN"
+    },
+    {
+      "value": "ALA",
+      "text": "ALAND ISLANDS"
+    },
+    {
+      "value": "ALB",
+      "text": "ALBANIA"
+    },
+    {
+      "value": "DZA",
+      "text": "ALGERIA"
+    },
+    {
+      "value": "ASM",
+      "text": "AMERICAN SAMOA"
+    },
+    {
+      "value": "AND",
+      "text": "ANDORRA"
+    },
+    {
+      "value": "AGO",
+      "text": "ANGOLA"
+    },
+    {
+      "value": "AIA",
+      "text": "ANGUILLA"
+    },
+    {
+      "value": "ATA",
+      "text": "ANTARCTICA"
+    },
+    {
+      "value": "ATG",
+      "text": "ANTIGUA AND BARBUDA"
+    },
+    {
+      "value": "ARG",
+      "text": "ARGENTINA"
+    },
+    {
+      "value": "ARM",
+      "text": "ARMENIA"
+    },
+    {
+      "value": "ABW",
+      "text": "ARUBA"
+    },
+    {
+      "value": "AUS",
+      "text": "AUSTRALIA"
+    },
+    {
+      "value": "AUT",
+      "text": "AUSTRIA"
+    },
+    {
+      "value": "AZE",
+      "text": "AZERBAIJAN"
+    },
+    {
+      "value": "BHS",
+      "text": "BAHAMAS"
+    },
+    {
+      "value": "BHR",
+      "text": "BAHRAIN"
+    },
+    {
+      "value": "BGD",
+      "text": "BANGLADESH"
+    },
+    {
+      "value": "BRB",
+      "text": "BARBADOS"
+    },
+    {
+      "value": "BLR",
+      "text": "BELARUS"
+    },
+    {
+      "value": "BEL",
+      "text": "BELGIUM"
+    },
+    {
+      "value": "BLZ",
+      "text": "BELIZE"
+    },
+    {
+      "value": "BEN",
+      "text": "BENIN (DAHOMEY)"
+    },
+    {
+      "value": "BMU",
+      "text": "BERMUDA"
+    },
+    {
+      "value": "BTN",
+      "text": "BHUTAN"
+    },
+    {
+      "value": "BOL",
+      "text": "BOLIVIA"
+    },
+    {
+      "value": "BIH",
+      "text": "BOSNIA AND HERZEGOVINA"
+    },
+    {
+      "value": "BWA",
+      "text": "BOTSWANA"
+    },
+    {
+      "value": "BVT",
+      "text": "BOUVET ISLAND"
+    },
+    {
+      "value": "BRA",
+      "text": "BRAZIL"
+    },
+    {
+      "value": "IOT",
+      "text": "BRITISH INDIAN OCEAN TERRITORY"
+    },
+    {
+      "value": "BRN",
+      "text": "BRUNEI DARUSSALAM"
+    },
+    {
+      "value": "BGR",
+      "text": "BULGARIA"
+    },
+    {
+      "value": "BFA",
+      "text": "BURKINA FASO ( UPPER VOLTA)"
+    },
+    {
+      "value": "BDI",
+      "text": "BURUNDI"
+    },
+    {
+      "value": "KHM",
+      "text": "CAMBODIA (KAMPUCHEA)"
+    },
+    {
+      "value": "CMR",
+      "text": "CAMEROON"
+    },
+    {
+      "value": "CAN",
+      "text": "CANADA"
+    },
+    {
+      "value": "CPV",
+      "text": "CAPE VERDE ISLANDS"
+    },
+    {
+      "value": "XCC",
+      "text": "CARRIBEAN COMMUNITY"
+    },
+    {
+      "value": "CYM",
+      "text": "CAYMAN ISLANDS"
+    },
+    {
+      "value": "CAF",
+      "text": "CENTRAL AFRICAN REPUBLIC"
+    },
+    {
+      "value": "TCD",
+      "text": "CHAD"
+    },
+    {
+      "value": "CHL",
+      "text": "CHILE"
+    },
+    {
+      "value": "CHN",
+      "text": "CHINA"
+    },
+    {
+      "value": "CXR",
+      "text": "CHRISTMAS ISLANDS"
+    },
+    {
+      "value": "CCK",
+      "text": "COCOS (KEELING) ISLANDS"
+    },
+    {
+      "value": "COL",
+      "text": "COLOMBIA"
+    },
+    {
+      "value": "COM",
+      "text": "COMOROS"
+    },
+    {
+      "value": "COG",
+      "text": "CONGO"
+    },
+    {
+      "value": "COD",
+      "text": "CONGO, DEMOCRATIC REPUBLIC OF THE (ZAIRE)"
+    },
+    {
+      "value": "COK",
+      "text": "COOK ISLANDS"
+    },
+    {
+      "value": "CRI",
+      "text": "COSTA RICA"
+    },
+    {
+      "value": "CIV",
+      "text": "COTE DIVOIRE"
+    },
+    {
+      "value": "HRV",
+      "text": "CROATIA -REPUBLIC OF CROATIA"
+    },
+    {
+      "value": "CUB",
+      "text": "CUBA"
+    },
+    {
+      "value": "CYP",
+      "text": "CYPRUS"
+    },
+    {
+      "value": "CZE",
+      "text": "CZECH REPUBLIC"
+    },
+    {
+      "value": "DNK",
+      "text": "DENMARK"
+    },
+    {
+      "value": "DJI",
+      "text": "DJIBOUTI"
+    },
+    {
+      "value": "DMA",
+      "text": "DOMINICA"
+    },
+    {
+      "value": "DOM",
+      "text": "DOMINICAN REPUBLIC"
+    },
+    {
+      "value": "TLS",
+      "text": "EAST TIMOR, DEMOCRATIC REPUBLIC OF"
+    },
+    {
+      "value": "ECU",
+      "text": "ECUADOR"
+    },
+    {
+      "value": "EGY",
+      "text": "EGYPT"
+    },
+    {
+      "value": "SLV",
+      "text": "EL SALVADOR"
+    },
+    {
+      "value": "GNQ",
+      "text": "EQUITORIAL GUINEA"
+    },
+    {
+      "value": "ERI",
+      "text": "ERITREA"
+    },
+    {
+      "value": "EST",
+      "text": "ESTONIA"
+    },
+    {
+      "value": "ETH",
+      "text": "ETHIOPIA"
+    },
+    {
+      "value": "FLK",
+      "text": "FALKLAND ISLANDS (MALVINAS)"
+    },
+    {
+      "value": "FRO",
+      "text": "FAROE ISLANDS"
+    },
+    {
+      "value": "FJI",
+      "text": "FIJI"
+    },
+    {
+      "value": "FIN",
+      "text": "FINLAND"
+    },
+    {
+      "value": "FRA",
+      "text": "FRANCE"
+    },
+    {
+      "value": "FXX",
+      "text": "FRANCE METROPOLITAN"
+    },
+    {
+      "value": "GUF",
+      "text": "FRENCH GUIANA"
+    },
+    {
+      "value": "ATF",
+      "text": "FRENCH SOUTHERN TERRITORIES"
+    },
+    {
+      "value": "GAB",
+      "text": "GABON"
+    },
+    {
+      "value": "GMB",
+      "text": "GAMBIA"
+    },
+    {
+      "value": "GEO",
+      "text": "GEORGIA"
+    },
+    {
+      "value": "DEU",
+      "text": "GERMANY"
+    },
+    {
+      "value": "GHA",
+      "text": "GHANA"
+    },
+    {
+      "value": "GIB",
+      "text": "GIBRALTAR"
+    },
+    {
+      "value": "GRC",
+      "text": "GREECE"
+    },
+    {
+      "value": "GRL",
+      "text": "GREENLAND"
+    },
+    {
+      "value": "GRD",
+      "text": "GRENADA"
+    },
+    {
+      "value": "GLP",
+      "text": "GUADELOUPE"
+    },
+    {
+      "value": "GUM",
+      "text": "GUAM"
+    },
+    {
+      "value": "GTM",
+      "text": "GUATEMALA"
+    },
+    {
+      "value": "GGY",
+      "text": "GUERNSEY"
+    },
+    {
+      "value": "GIN",
+      "text": "GUINEA"
+    },
+    {
+      "value": "GNB",
+      "text": "GUINEA BISSAU"
+    },
+    {
+      "value": "GUY",
+      "text": "GUYANA"
+    },
+    {
+      "value": "HTI",
+      "text": "HAITI"
+    },
+    {
+      "value": "HMD",
+      "text": "HEARD AND MCDONALD ISLANDS"
+    },
+    {
+      "value": "VAT",
+      "text": "HOLY SEE (VATICAN CITY STATE)"
+    },
+    {
+      "value": "HND",
+      "text": "HONDURAS"
+    },
+    {
+      "value": "HKG",
+      "text": "HONG KONG"
+    },
+    {
+      "value": "HUN",
+      "text": "HUNGARY"
+    },
+    {
+      "value": "ISL",
+      "text": "ICELAND"
+    },
+    {
+      "value": "IND",
+      "text": "INDIA"
+    },
+    {
+      "value": "IDN",
+      "text": "INDONESIA"
+    },
+    {
+      "value": "IRN",
+      "text": "IRAN"
+    },
+    {
+      "value": "IRQ",
+      "text": "IRAQ"
+    },
+    {
+      "value": "IRL",
+      "text": "IRELAND"
+    },
+    {
+      "value": "IMN",
+      "text": "ISLE OF MAN"
+    },
+    {
+      "value": "ISR",
+      "text": "ISRAEL"
+    },
+    {
+      "value": "ITA",
+      "text": "ITALY"
+    },
+    {
+      "value": "JAM",
+      "text": "JAMAICA"
+    },
+    {
+      "value": "JPN",
+      "text": "JAPAN"
+    },
+    {
+      "value": "JEY",
+      "text": "JERSEY"
+    },
+    {
+      "value": "JOR",
+      "text": "JORDAN"
+    },
+    {
+      "value": "KAZ",
+      "text": "KAZAKHSTAN"
+    },
+    {
+      "value": "KEN",
+      "text": "KENYA"
+    },
+    {
+      "value": "SWZ",
+      "text": "KINGDOM OF ESWATINI"
+    },
+    {
+      "value": "KIR",
+      "text": "KIRIBATI"
+    },
+    {
+      "value": "PRK",
+      "text": "KOREA, DEMOCRATIC PEOPLES REPUBLIC OF"
+    },
+    {
+      "value": "KOR",
+      "text": "KOREA, REPUBLIC OF"
+    },
+    {
+      "value": "KWT",
+      "text": "KUWAIT"
+    },
+    {
+      "value": "KGZ",
+      "text": "KYRGYZSTAN"
+    },
+    {
+      "value": "LAO",
+      "text": "LAOS"
+    },
+    {
+      "value": "LVA",
+      "text": "LATVIA"
+    },
+    {
+      "value": "LBN",
+      "text": "LEBANON"
+    },
+    {
+      "value": "LSO",
+      "text": "LESOTHO"
+    },
+    {
+      "value": "LBR",
+      "text": "LIBERIA"
+    },
+    {
+      "value": "LBY",
+      "text": "LIBYA"
+    },
+    {
+      "value": "LIE",
+      "text": "LIECHTENSTEIN"
+    },
+    {
+      "value": "LTU",
+      "text": "LITHUANIA"
+    },
+    {
+      "value": "LUX",
+      "text": "LUXEMBOURG"
+    },
+    {
+      "value": "MAC",
+      "text": "MACAU"
+    },
+    {
+      "value": "MDG",
+      "text": "MADAGASCAR"
+    },
+    {
+      "value": "MWI",
+      "text": "MALAWI"
+    },
+    {
+      "value": "MYS",
+      "text": "MALAYSIA"
+    },
+    {
+      "value": "MDV",
+      "text": "MALDIVES"
+    },
+    {
+      "value": "MLI",
+      "text": "MALI"
+    },
+    {
+      "value": "MLT",
+      "text": "MALTA"
+    },
+    {
+      "value": "MHL",
+      "text": "MARSHALL ISLANDS"
+    },
+    {
+      "value": "MTQ",
+      "text": "MARTINIQUE"
+    },
+    {
+      "value": "MRT",
+      "text": "MAURITANIA"
+    },
+    {
+      "value": "MUS",
+      "text": "MAURITIUS"
+    },
+    {
+      "value": "MYT",
+      "text": "MAYOTTE"
+    },
+    {
+      "value": "MEX",
+      "text": "MEXICO"
+    },
+    {
+      "value": "FSM",
+      "text": "MICRONESIA, FEDERATED STATES OF"
+    },
+    {
+      "value": "MDA",
+      "text": "MOLDOVA, REPUBLIC OF"
+    },
+    {
+      "value": "MCO",
+      "text": "MONACO"
+    },
+    {
+      "value": "MNG",
+      "text": "MONGOLIA"
+    },
+    {
+      "value": "MNE",
+      "text": "MONTENEGRO"
+    },
+    {
+      "value": "MSR",
+      "text": "MONTSERRAT"
+    },
+    {
+      "value": "MAR",
+      "text": "MOROCCO"
+    },
+    {
+      "value": "MOZ",
+      "text": "MOZAMBIQUE"
+    },
+    {
+      "value": "MMR",
+      "text": "MYANMAR (BURMA)"
+    },
+    {
+      "value": "NAM",
+      "text": "NAMIBIA"
+    },
+    {
+      "value": "NRU",
+      "text": "NAURU"
+    },
+    {
+      "value": "NPL",
+      "text": "NEPAL"
+    },
+    {
+      "value": "NLD",
+      "text": "NETHERLANDS"
+    },
+    {
+      "value": "ANT",
+      "text": "NETHERLANDS ANTILLES"
+    },
+    {
+      "value": "NTZ",
+      "text": "NEUTRAL ZONE"
+    },
+    {
+      "value": "NCL",
+      "text": "NEW CALEDONIA"
+    },
+    {
+      "value": "NZL",
+      "text": "NEW ZEALAND"
+    },
+    {
+      "value": "NIC",
+      "text": "NICARAGUA"
+    },
+    {
+      "value": "NER",
+      "text": "NIGER"
+    },
+    {
+      "value": "NGA",
+      "text": "NIGERIA"
+    },
+    {
+      "value": "NIU",
+      "text": "NIUE"
+    },
+    {
+      "value": "NFK",
+      "text": "NORFOLK ISLAND"
+    },
+    {
+      "value": "MNP",
+      "text": "NORTHERN MARIANA ISLANDS"
+    },
+    {
+      "value": "NOR",
+      "text": "NORWAY"
+    },
+    {
+      "value": "OMN",
+      "text": "OMAN"
+    },
+    {
+      "value": "PAK",
+      "text": "PAKISTAN"
+    },
+    {
+      "value": "PLW",
+      "text": "PALAU"
+    },
+    {
+      "value": "PSE",
+      "text": "PALESTINE"
+    },
+    {
+      "value": "PAN",
+      "text": "PANAMA"
+    },
+    {
+      "value": "PNG",
+      "text": "PAPUA NEW GUINEA"
+    },
+    {
+      "value": "PRY",
+      "text": "PARAGUAY"
+    },
+    {
+      "value": "XXX",
+      "text": "PERSON OF UNSPECIFIED NATIONALITY"
+    },
+    {
+      "value": "PER",
+      "text": "PERU"
+    },
+    {
+      "value": "PHL",
+      "text": "PHILIPPINES"
+    },
+    {
+      "value": "PCN",
+      "text": "PITCAIRN"
+    },
+    {
+      "value": "POL",
+      "text": "POLAND"
+    },
+    {
+      "value": "PRT",
+      "text": "PORTUGAL"
+    },
+    {
+      "value": "PRI",
+      "text": "PUERTO RICO"
+    },
+    {
+      "value": "QAT",
+      "text": "QATAR"
+    },
+    {
+      "value": "XXB",
+      "text": "REFUGEE"
+    },
+    {
+      "value": "XXC",
+      "text": "REFUGEE (NON-CONVENTIONAL) OTHER THAN XXB"
+    },
+    {
+      "value": "MKD",
+      "text": "REPUBLIC OF NORTH MACEDONIA"
+    },
+    {
+      "value": "UNK",
+      "text": "RESIDENT OF KOSOVO (UNMIK)"
+    },
+    {
+      "value": "REU",
+      "text": "REUNION ISLANDS"
+    },
+    {
+      "value": "ROU",
+      "text": "ROMANIA"
+    },
+    {
+      "value": "RUS",
+      "text": "RUSSIAN FEDERATION"
+    },
+    {
+      "value": "RWA",
+      "text": "RWANDA"
+    },
+    {
+      "value": "BLM",
+      "text": "SAINT BARTHELEMY"
+    },
+    {
+      "value": "SHN",
+      "text": "SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+    },
+    {
+      "value": "KNA",
+      "text": "SAINT KITTS AND NEVIS"
+    },
+    {
+      "value": "LCA",
+      "text": "SAINT LUCIA"
+    },
+    {
+      "value": "SPM",
+      "text": "SAINT PIERRE AND MIQUELON"
+    },
+    {
+      "value": "VCT",
+      "text": "SAINT VINCENT AND THE GRENADINES"
+    },
+    {
+      "value": "WSM",
+      "text": "SAMOA"
+    },
+    {
+      "value": "SMR",
+      "text": "SAN MARINO"
+    },
+    {
+      "value": "STP",
+      "text": "SAO TOME AND PRINCIPE"
+    },
+    {
+      "value": "SAU",
+      "text": "SAUDI ARABIA"
+    },
+    {
+      "value": "SEN",
+      "text": "SENEGAL"
+    },
+    {
+      "value": "SRB",
+      "text": "SERBIA"
+    },
+    {
+      "value": "SYC",
+      "text": "SEYCHELLES"
+    },
+    {
+      "value": "SLE",
+      "text": "SIERRA LEONE"
+    },
+    {
+      "value": "SGP",
+      "text": "SINGAPORE"
+    },
+    {
+      "value": "SVK",
+      "text": "SLOVAK REPUBLIC"
+    },
+    {
+      "value": "SVN",
+      "text": "SLOVENIA"
+    },
+    {
+      "value": "SLB",
+      "text": "SOLOMON ISLANDS"
+    },
+    {
+      "value": "SOM",
+      "text": "SOMALIA"
+    },
+    {
+      "value": "ZAF",
+      "text": "SOUTH AFRICA"
+    },
+    {
+      "value": "SGS",
+      "text": "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS"
+    },
+    {
+      "value": "SSD",
+      "text": "SOUTH SUDAN"
+    },
+    {
+      "value": "XOM",
+      "text": "SOVEREIGN MILITARY ORDER OF MALTA"
+    },
+    {
+      "value": "ESP",
+      "text": "SPAIN"
+    },
+    {
+      "value": "LKA",
+      "text": "SRI LANKA"
+    },
+    {
+      "value": "XXA",
+      "text": "STATELESS PERSON"
+    },
+    {
+      "value": "SDN",
+      "text": "SUDAN"
+    },
+    {
+      "value": "SUR",
+      "text": "SURINAME"
+    },
+    {
+      "value": "SJM",
+      "text": "SVALBARD AND JAN MAYEN ISLANDS"
+    },
+    {
+      "value": "SWE",
+      "text": "SWEDEN"
+    },
+    {
+      "value": "CHE",
+      "text": "SWITZERLAND"
+    },
+    {
+      "value": "SYR",
+      "text": "SYRIA"
+    },
+    {
+      "value": "TWN",
+      "text": "TAIWAN"
+    },
+    {
+      "value": "TJK",
+      "text": "TAJIKISTAN"
+    },
+    {
+      "value": "TZA",
+      "text": "TANZANIA"
+    },
+    {
+      "value": "THA",
+      "text": "THAILAND"
+    },
+    {
+      "value": "TBT",
+      "text": "TIBETAN ORIGIN"
+    },
+    {
+      "value": "TGO",
+      "text": "TOGO"
+    },
+    {
+      "value": "TKL",
+      "text": "TOKELAU"
+    },
+    {
+      "value": "TON",
+      "text": "TONGA"
+    },
+    {
+      "value": "TTO",
+      "text": "TRINIDAD AND TOBAGO"
+    },
+    {
+      "value": "TUN",
+      "text": "TUNISIA"
+    },
+    {
+      "value": "TUR",
+      "text": "TURKEY"
+    },
+    {
+      "value": "TKM",
+      "text": "TURKMENISTAN"
+    },
+    {
+      "value": "TCA",
+      "text": "TURKS AND CAICOS ISLANDS"
+    },
+    {
+      "value": "TUV",
+      "text": "TUVALU"
+    },
+    {
+      "value": "UGA",
+      "text": "UGANDA"
+    },
+    {
+      "value": "GBD",
+      "text": "UK BRITISH DEPENDENT TERRITORIES CITIZEN"
+    },
+    {
+      "value": "GBO",
+      "text": "UK BRITISH OVERSEAS CITIZEN"
+    },
+    {
+      "value": "GBN",
+      "text": "UK BRITISH OVERSEAS NATIONAL"
+    },
+    {
+      "value": "GBP",
+      "text": "UK BRITISH PROTECTED PERSON"
+    },
+    {
+      "value": "GBS",
+      "text": "UK BRITISH SUBJECT"
+    },
+    {
+      "value": "UKR",
+      "text": "UKRAINE"
+    },
+    {
+      "value": "ARE",
+      "text": "UNITED ARAB EMIRATES"
+    },
+    {
+      "value": "GBR",
+      "text": "UNITED KINGDOM"
+    },
+    {
+      "value": "UNO",
+      "text": "UNITED NATIONS ORGANIZATION"
+    },
+    {
+      "value": "UNA",
+      "text": "UNITED NATIONS SPECIALIZED AGENCY"
+    },
+    {
+      "value": "UMI",
+      "text": "UNITED STATES MINOR OUTLYING ISLANDS"
+    },
+    {
+      "value": "USA",
+      "text": "UNITED STATES OF AMERICA"
+    },
+    {
+      "value": "URY",
+      "text": "URUGUAY"
+    },
+    {
+      "value": "UZB",
+      "text": "UZBEKISTAN"
+    },
+    {
+      "value": "VUT",
+      "text": "VANUATU (NEW HEBRIDES)"
+    },
+    {
+      "value": "VEN",
+      "text": "VENEZUELA"
+    },
+    {
+      "value": "VNM",
+      "text": "VIETNAM"
+    },
+    {
+      "value": "VGB",
+      "text": "VIRGIN ISLANDS (BRITISH)"
+    },
+    {
+      "value": "VIR",
+      "text": "VIRGIN ISLANDS (US)"
+    },
+    {
+      "value": "WLF",
+      "text": "WALLIS AND FUTUNA ISLANDS"
+    },
+    {
+      "value": "ESH",
+      "text": "WESTERN SAHARA"
+    },
+    {
+      "value": "YEM",
+      "text": "YEMEN"
+    },
+    {
+      "value": "YUG",
+      "text": "YUGOSLAVIA"
+    },
+    {
+      "value": "ZMB",
+      "text": "ZAMBIA"
+    },
+    {
+      "value": "ZWE",
+      "text": "ZIMBABWE"
+    }
+  ],
+  "applicant_visatype": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "161",
+      "text": "AYUSH VISA"
+    },
+    {
+      "value": "1",
+      "text": "BUSINESS VISA"
+    },
+    {
+      "value": "2",
+      "text": "CONFERENCE VISA"
+    },
+    {
+      "value": "91",
+      "text": "DIPLOMATIC DEPENDENT VISA"
+    },
+    {
+      "value": "3",
+      "text": "DIPLOMATIC VISA"
+    },
+    {
+      "value": "97",
+      "text": "DOUBLE ENTRY VISA (ONLY FOR BANGLADESH NATIONALS)"
+    },
+    {
+      "value": "37",
+      "text": "e-Emergency X-Misc Visa"
+    },
+    {
+      "value": "4",
+      "text": "EMPLOYMENT VISA"
+    },
+    {
+      "value": "94",
+      "text": "ENTRY VISA"
+    },
+    {
+      "value": "42",
+      "text": "e-Student Visa"
+    },
+    {
+      "value": "43",
+      "text": "e-Student X Visa"
+    },
+    {
+      "value": "98",
+      "text": "e-VISA"
+    },
+    {
+      "value": "28",
+      "text": "FILMS VISA"
+    },
+    {
+      "value": "6",
+      "text": "JOURNALIST VISA"
+    },
+    {
+      "value": "7",
+      "text": "LONG TERM VISA"
+    },
+    {
+      "value": "92",
+      "text": "MEDICAL VISA"
+    },
+    {
+      "value": "10",
+      "text": "MISC SP PERMISSION"
+    },
+    {
+      "value": "11",
+      "text": "MISSIONARY VISA"
+    },
+    {
+      "value": "93",
+      "text": "MOUNTAINEERING VISA"
+    },
+    {
+      "value": "22",
+      "text": "OCI"
+    },
+    {
+      "value": "90",
+      "text": "OFFICIAL DEPENDENT VISA"
+    },
+    {
+      "value": "12",
+      "text": "OFFICIAL VISA"
+    },
+    {
+      "value": "13",
+      "text": "PIO CARD HOLDER"
+    },
+    {
+      "value": "96",
+      "text": "PLIGRIM VISA(ONLY FOR PAKISTAN NATIONALS)"
+    },
+    {
+      "value": "16",
+      "text": "STUDENT VISA"
+    },
+    {
+      "value": "24",
+      "text": "TEMPORARY LANDING PERMIT"
+    },
+    {
+      "value": "17",
+      "text": "TOURIST VISA"
+    },
+    {
+      "value": "18",
+      "text": "TRANSIT VISA"
+    },
+    {
+      "value": "33",
+      "text": "UN DIPLOMAT VISA"
+    },
+    {
+      "value": "19",
+      "text": "UNITED NATION"
+    },
+    {
+      "value": "34",
+      "text": "UN OFFICIAL VISA"
+    },
+    {
+      "value": "99",
+      "text": "VISA-ON-ARRIVAL"
+    },
+    {
+      "value": "95",
+      "text": "VISITOR VISA(ONLY FOR PAKISTAN NATIONALS)"
+    }
+  ],
+  "applicant_visa_subtype_code": [
+    {
+      "value": "",
+      "text": "Select"
+    }
+  ],
+  "applicant_arrivedfromcountry": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "AFG",
+      "text": "AFGHANISTAN"
+    },
+    {
+      "value": "ALA",
+      "text": "ALAND ISLANDS"
+    },
+    {
+      "value": "ALB",
+      "text": "ALBANIA"
+    },
+    {
+      "value": "DZA",
+      "text": "ALGERIA"
+    },
+    {
+      "value": "ASM",
+      "text": "AMERICAN SAMOA"
+    },
+    {
+      "value": "AND",
+      "text": "ANDORRA"
+    },
+    {
+      "value": "AGO",
+      "text": "ANGOLA"
+    },
+    {
+      "value": "AIA",
+      "text": "ANGUILLA"
+    },
+    {
+      "value": "ATA",
+      "text": "ANTARCTICA"
+    },
+    {
+      "value": "ATG",
+      "text": "ANTIGUA AND BARBUDA"
+    },
+    {
+      "value": "ARG",
+      "text": "ARGENTINA"
+    },
+    {
+      "value": "ARM",
+      "text": "ARMENIA"
+    },
+    {
+      "value": "ABW",
+      "text": "ARUBA"
+    },
+    {
+      "value": "AUS",
+      "text": "AUSTRALIA"
+    },
+    {
+      "value": "AUT",
+      "text": "AUSTRIA"
+    },
+    {
+      "value": "AZE",
+      "text": "AZERBAIJAN"
+    },
+    {
+      "value": "BHS",
+      "text": "BAHAMAS"
+    },
+    {
+      "value": "BHR",
+      "text": "BAHRAIN"
+    },
+    {
+      "value": "BGD",
+      "text": "BANGLADESH"
+    },
+    {
+      "value": "BRB",
+      "text": "BARBADOS"
+    },
+    {
+      "value": "BLR",
+      "text": "BELARUS"
+    },
+    {
+      "value": "BEL",
+      "text": "BELGIUM"
+    },
+    {
+      "value": "BLZ",
+      "text": "BELIZE"
+    },
+    {
+      "value": "BEN",
+      "text": "BENIN (DAHOMEY)"
+    },
+    {
+      "value": "BMU",
+      "text": "BERMUDA"
+    },
+    {
+      "value": "BTN",
+      "text": "BHUTAN"
+    },
+    {
+      "value": "BOL",
+      "text": "BOLIVIA"
+    },
+    {
+      "value": "BIH",
+      "text": "BOSNIA AND HERZEGOVINA"
+    },
+    {
+      "value": "BWA",
+      "text": "BOTSWANA"
+    },
+    {
+      "value": "BVT",
+      "text": "BOUVET ISLAND"
+    },
+    {
+      "value": "BRA",
+      "text": "BRAZIL"
+    },
+    {
+      "value": "IOT",
+      "text": "BRITISH INDIAN OCEAN TERRITORY"
+    },
+    {
+      "value": "BRN",
+      "text": "BRUNEI DARUSSALAM"
+    },
+    {
+      "value": "BGR",
+      "text": "BULGARIA"
+    },
+    {
+      "value": "BFA",
+      "text": "BURKINA FASO ( UPPER VOLTA)"
+    },
+    {
+      "value": "BDI",
+      "text": "BURUNDI"
+    },
+    {
+      "value": "KHM",
+      "text": "CAMBODIA (KAMPUCHEA)"
+    },
+    {
+      "value": "CMR",
+      "text": "CAMEROON"
+    },
+    {
+      "value": "CAN",
+      "text": "CANADA"
+    },
+    {
+      "value": "CPV",
+      "text": "CAPE VERDE ISLANDS"
+    },
+    {
+      "value": "XCC",
+      "text": "CARRIBEAN COMMUNITY"
+    },
+    {
+      "value": "CYM",
+      "text": "CAYMAN ISLANDS"
+    },
+    {
+      "value": "CAF",
+      "text": "CENTRAL AFRICAN REPUBLIC"
+    },
+    {
+      "value": "TCD",
+      "text": "CHAD"
+    },
+    {
+      "value": "CHL",
+      "text": "CHILE"
+    },
+    {
+      "value": "CHN",
+      "text": "CHINA"
+    },
+    {
+      "value": "CXR",
+      "text": "CHRISTMAS ISLANDS"
+    },
+    {
+      "value": "CCK",
+      "text": "COCOS (KEELING) ISLANDS"
+    },
+    {
+      "value": "COL",
+      "text": "COLOMBIA"
+    },
+    {
+      "value": "COM",
+      "text": "COMOROS"
+    },
+    {
+      "value": "COG",
+      "text": "CONGO"
+    },
+    {
+      "value": "COD",
+      "text": "CONGO, DEMOCRATIC REPUBLIC OF THE (ZAIRE)"
+    },
+    {
+      "value": "COK",
+      "text": "COOK ISLANDS"
+    },
+    {
+      "value": "CRI",
+      "text": "COSTA RICA"
+    },
+    {
+      "value": "CIV",
+      "text": "COTE DIVOIRE"
+    },
+    {
+      "value": "HRV",
+      "text": "CROATIA -REPUBLIC OF CROATIA"
+    },
+    {
+      "value": "CUB",
+      "text": "CUBA"
+    },
+    {
+      "value": "CYP",
+      "text": "CYPRUS"
+    },
+    {
+      "value": "CZE",
+      "text": "CZECH REPUBLIC"
+    },
+    {
+      "value": "DNK",
+      "text": "DENMARK"
+    },
+    {
+      "value": "DJI",
+      "text": "DJIBOUTI"
+    },
+    {
+      "value": "DMA",
+      "text": "DOMINICA"
+    },
+    {
+      "value": "DOM",
+      "text": "DOMINICAN REPUBLIC"
+    },
+    {
+      "value": "TLS",
+      "text": "EAST TIMOR, DEMOCRATIC REPUBLIC OF"
+    },
+    {
+      "value": "ECU",
+      "text": "ECUADOR"
+    },
+    {
+      "value": "EGY",
+      "text": "EGYPT"
+    },
+    {
+      "value": "SLV",
+      "text": "EL SALVADOR"
+    },
+    {
+      "value": "GNQ",
+      "text": "EQUITORIAL GUINEA"
+    },
+    {
+      "value": "ERI",
+      "text": "ERITREA"
+    },
+    {
+      "value": "EST",
+      "text": "ESTONIA"
+    },
+    {
+      "value": "ETH",
+      "text": "ETHIOPIA"
+    },
+    {
+      "value": "FLK",
+      "text": "FALKLAND ISLANDS (MALVINAS)"
+    },
+    {
+      "value": "FRO",
+      "text": "FAROE ISLANDS"
+    },
+    {
+      "value": "FJI",
+      "text": "FIJI"
+    },
+    {
+      "value": "FIN",
+      "text": "FINLAND"
+    },
+    {
+      "value": "FRA",
+      "text": "FRANCE"
+    },
+    {
+      "value": "FXX",
+      "text": "FRANCE METROPOLITAN"
+    },
+    {
+      "value": "GUF",
+      "text": "FRENCH GUIANA"
+    },
+    {
+      "value": "ATF",
+      "text": "FRENCH SOUTHERN TERRITORIES"
+    },
+    {
+      "value": "GAB",
+      "text": "GABON"
+    },
+    {
+      "value": "GMB",
+      "text": "GAMBIA"
+    },
+    {
+      "value": "GEO",
+      "text": "GEORGIA"
+    },
+    {
+      "value": "DEU",
+      "text": "GERMANY"
+    },
+    {
+      "value": "GHA",
+      "text": "GHANA"
+    },
+    {
+      "value": "GIB",
+      "text": "GIBRALTAR"
+    },
+    {
+      "value": "GRC",
+      "text": "GREECE"
+    },
+    {
+      "value": "GRL",
+      "text": "GREENLAND"
+    },
+    {
+      "value": "GRD",
+      "text": "GRENADA"
+    },
+    {
+      "value": "GLP",
+      "text": "GUADELOUPE"
+    },
+    {
+      "value": "GUM",
+      "text": "GUAM"
+    },
+    {
+      "value": "GTM",
+      "text": "GUATEMALA"
+    },
+    {
+      "value": "GGY",
+      "text": "GUERNSEY"
+    },
+    {
+      "value": "GIN",
+      "text": "GUINEA"
+    },
+    {
+      "value": "GNB",
+      "text": "GUINEA BISSAU"
+    },
+    {
+      "value": "GUY",
+      "text": "GUYANA"
+    },
+    {
+      "value": "HTI",
+      "text": "HAITI"
+    },
+    {
+      "value": "HMD",
+      "text": "HEARD AND MCDONALD ISLANDS"
+    },
+    {
+      "value": "VAT",
+      "text": "HOLY SEE (VATICAN CITY STATE)"
+    },
+    {
+      "value": "HND",
+      "text": "HONDURAS"
+    },
+    {
+      "value": "HKG",
+      "text": "HONG KONG"
+    },
+    {
+      "value": "HUN",
+      "text": "HUNGARY"
+    },
+    {
+      "value": "ISL",
+      "text": "ICELAND"
+    },
+    {
+      "value": "IDN",
+      "text": "INDONESIA"
+    },
+    {
+      "value": "IRN",
+      "text": "IRAN"
+    },
+    {
+      "value": "IRQ",
+      "text": "IRAQ"
+    },
+    {
+      "value": "IRL",
+      "text": "IRELAND"
+    },
+    {
+      "value": "IMN",
+      "text": "ISLE OF MAN"
+    },
+    {
+      "value": "ISR",
+      "text": "ISRAEL"
+    },
+    {
+      "value": "ITA",
+      "text": "ITALY"
+    },
+    {
+      "value": "JAM",
+      "text": "JAMAICA"
+    },
+    {
+      "value": "JPN",
+      "text": "JAPAN"
+    },
+    {
+      "value": "JEY",
+      "text": "JERSEY"
+    },
+    {
+      "value": "JOR",
+      "text": "JORDAN"
+    },
+    {
+      "value": "KAZ",
+      "text": "KAZAKHSTAN"
+    },
+    {
+      "value": "KEN",
+      "text": "KENYA"
+    },
+    {
+      "value": "SWZ",
+      "text": "KINGDOM OF ESWATINI"
+    },
+    {
+      "value": "KIR",
+      "text": "KIRIBATI"
+    },
+    {
+      "value": "PRK",
+      "text": "KOREA, DEMOCRATIC PEOPLES REPUBLIC OF"
+    },
+    {
+      "value": "KOR",
+      "text": "KOREA, REPUBLIC OF"
+    },
+    {
+      "value": "KWT",
+      "text": "KUWAIT"
+    },
+    {
+      "value": "KGZ",
+      "text": "KYRGYZSTAN"
+    },
+    {
+      "value": "LAO",
+      "text": "LAOS"
+    },
+    {
+      "value": "LVA",
+      "text": "LATVIA"
+    },
+    {
+      "value": "LBN",
+      "text": "LEBANON"
+    },
+    {
+      "value": "LSO",
+      "text": "LESOTHO"
+    },
+    {
+      "value": "LBR",
+      "text": "LIBERIA"
+    },
+    {
+      "value": "LBY",
+      "text": "LIBYA"
+    },
+    {
+      "value": "LIE",
+      "text": "LIECHTENSTEIN"
+    },
+    {
+      "value": "LTU",
+      "text": "LITHUANIA"
+    },
+    {
+      "value": "LUX",
+      "text": "LUXEMBOURG"
+    },
+    {
+      "value": "MAC",
+      "text": "MACAU"
+    },
+    {
+      "value": "MDG",
+      "text": "MADAGASCAR"
+    },
+    {
+      "value": "MWI",
+      "text": "MALAWI"
+    },
+    {
+      "value": "MYS",
+      "text": "MALAYSIA"
+    },
+    {
+      "value": "MDV",
+      "text": "MALDIVES"
+    },
+    {
+      "value": "MLI",
+      "text": "MALI"
+    },
+    {
+      "value": "MLT",
+      "text": "MALTA"
+    },
+    {
+      "value": "MHL",
+      "text": "MARSHALL ISLANDS"
+    },
+    {
+      "value": "MTQ",
+      "text": "MARTINIQUE"
+    },
+    {
+      "value": "MRT",
+      "text": "MAURITANIA"
+    },
+    {
+      "value": "MUS",
+      "text": "MAURITIUS"
+    },
+    {
+      "value": "MYT",
+      "text": "MAYOTTE"
+    },
+    {
+      "value": "MEX",
+      "text": "MEXICO"
+    },
+    {
+      "value": "FSM",
+      "text": "MICRONESIA, FEDERATED STATES OF"
+    },
+    {
+      "value": "MDA",
+      "text": "MOLDOVA, REPUBLIC OF"
+    },
+    {
+      "value": "MCO",
+      "text": "MONACO"
+    },
+    {
+      "value": "MNG",
+      "text": "MONGOLIA"
+    },
+    {
+      "value": "MNE",
+      "text": "MONTENEGRO"
+    },
+    {
+      "value": "MSR",
+      "text": "MONTSERRAT"
+    },
+    {
+      "value": "MAR",
+      "text": "MOROCCO"
+    },
+    {
+      "value": "MOZ",
+      "text": "MOZAMBIQUE"
+    },
+    {
+      "value": "MMR",
+      "text": "MYANMAR (BURMA)"
+    },
+    {
+      "value": "NAM",
+      "text": "NAMIBIA"
+    },
+    {
+      "value": "NRU",
+      "text": "NAURU"
+    },
+    {
+      "value": "NPL",
+      "text": "NEPAL"
+    },
+    {
+      "value": "NLD",
+      "text": "NETHERLANDS"
+    },
+    {
+      "value": "ANT",
+      "text": "NETHERLANDS ANTILLES"
+    },
+    {
+      "value": "NTZ",
+      "text": "NEUTRAL ZONE"
+    },
+    {
+      "value": "NCL",
+      "text": "NEW CALEDONIA"
+    },
+    {
+      "value": "NZL",
+      "text": "NEW ZEALAND"
+    },
+    {
+      "value": "NIC",
+      "text": "NICARAGUA"
+    },
+    {
+      "value": "NER",
+      "text": "NIGER"
+    },
+    {
+      "value": "NGA",
+      "text": "NIGERIA"
+    },
+    {
+      "value": "NIU",
+      "text": "NIUE"
+    },
+    {
+      "value": "NFK",
+      "text": "NORFOLK ISLAND"
+    },
+    {
+      "value": "MNP",
+      "text": "NORTHERN MARIANA ISLANDS"
+    },
+    {
+      "value": "NOR",
+      "text": "NORWAY"
+    },
+    {
+      "value": "OMN",
+      "text": "OMAN"
+    },
+    {
+      "value": "PAK",
+      "text": "PAKISTAN"
+    },
+    {
+      "value": "PLW",
+      "text": "PALAU"
+    },
+    {
+      "value": "PSE",
+      "text": "PALESTINE"
+    },
+    {
+      "value": "PAN",
+      "text": "PANAMA"
+    },
+    {
+      "value": "PNG",
+      "text": "PAPUA NEW GUINEA"
+    },
+    {
+      "value": "PRY",
+      "text": "PARAGUAY"
+    },
+    {
+      "value": "XXX",
+      "text": "PERSON OF UNSPECIFIED NATIONALITY"
+    },
+    {
+      "value": "PER",
+      "text": "PERU"
+    },
+    {
+      "value": "PHL",
+      "text": "PHILIPPINES"
+    },
+    {
+      "value": "PCN",
+      "text": "PITCAIRN"
+    },
+    {
+      "value": "POL",
+      "text": "POLAND"
+    },
+    {
+      "value": "PRT",
+      "text": "PORTUGAL"
+    },
+    {
+      "value": "PRI",
+      "text": "PUERTO RICO"
+    },
+    {
+      "value": "QAT",
+      "text": "QATAR"
+    },
+    {
+      "value": "XXB",
+      "text": "REFUGEE"
+    },
+    {
+      "value": "XXC",
+      "text": "REFUGEE (NON-CONVENTIONAL) OTHER THAN XXB"
+    },
+    {
+      "value": "MKD",
+      "text": "REPUBLIC OF NORTH MACEDONIA"
+    },
+    {
+      "value": "UNK",
+      "text": "RESIDENT OF KOSOVO (UNMIK)"
+    },
+    {
+      "value": "REU",
+      "text": "REUNION ISLANDS"
+    },
+    {
+      "value": "ROU",
+      "text": "ROMANIA"
+    },
+    {
+      "value": "RUS",
+      "text": "RUSSIAN FEDERATION"
+    },
+    {
+      "value": "RWA",
+      "text": "RWANDA"
+    },
+    {
+      "value": "BLM",
+      "text": "SAINT BARTHELEMY"
+    },
+    {
+      "value": "SHN",
+      "text": "SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+    },
+    {
+      "value": "KNA",
+      "text": "SAINT KITTS AND NEVIS"
+    },
+    {
+      "value": "LCA",
+      "text": "SAINT LUCIA"
+    },
+    {
+      "value": "SPM",
+      "text": "SAINT PIERRE AND MIQUELON"
+    },
+    {
+      "value": "VCT",
+      "text": "SAINT VINCENT AND THE GRENADINES"
+    },
+    {
+      "value": "WSM",
+      "text": "SAMOA"
+    },
+    {
+      "value": "SMR",
+      "text": "SAN MARINO"
+    },
+    {
+      "value": "STP",
+      "text": "SAO TOME AND PRINCIPE"
+    },
+    {
+      "value": "SAU",
+      "text": "SAUDI ARABIA"
+    },
+    {
+      "value": "SEN",
+      "text": "SENEGAL"
+    },
+    {
+      "value": "SRB",
+      "text": "SERBIA"
+    },
+    {
+      "value": "SYC",
+      "text": "SEYCHELLES"
+    },
+    {
+      "value": "SLE",
+      "text": "SIERRA LEONE"
+    },
+    {
+      "value": "SGP",
+      "text": "SINGAPORE"
+    },
+    {
+      "value": "SVK",
+      "text": "SLOVAK REPUBLIC"
+    },
+    {
+      "value": "SVN",
+      "text": "SLOVENIA"
+    },
+    {
+      "value": "SLB",
+      "text": "SOLOMON ISLANDS"
+    },
+    {
+      "value": "SOM",
+      "text": "SOMALIA"
+    },
+    {
+      "value": "ZAF",
+      "text": "SOUTH AFRICA"
+    },
+    {
+      "value": "SGS",
+      "text": "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS"
+    },
+    {
+      "value": "SSD",
+      "text": "SOUTH SUDAN"
+    },
+    {
+      "value": "XOM",
+      "text": "SOVEREIGN MILITARY ORDER OF MALTA"
+    },
+    {
+      "value": "ESP",
+      "text": "SPAIN"
+    },
+    {
+      "value": "LKA",
+      "text": "SRI LANKA"
+    },
+    {
+      "value": "XXA",
+      "text": "STATELESS PERSON"
+    },
+    {
+      "value": "SDN",
+      "text": "SUDAN"
+    },
+    {
+      "value": "SUR",
+      "text": "SURINAME"
+    },
+    {
+      "value": "SJM",
+      "text": "SVALBARD AND JAN MAYEN ISLANDS"
+    },
+    {
+      "value": "SWE",
+      "text": "SWEDEN"
+    },
+    {
+      "value": "CHE",
+      "text": "SWITZERLAND"
+    },
+    {
+      "value": "SYR",
+      "text": "SYRIA"
+    },
+    {
+      "value": "TWN",
+      "text": "TAIWAN"
+    },
+    {
+      "value": "TJK",
+      "text": "TAJIKISTAN"
+    },
+    {
+      "value": "TZA",
+      "text": "TANZANIA"
+    },
+    {
+      "value": "THA",
+      "text": "THAILAND"
+    },
+    {
+      "value": "TBT",
+      "text": "TIBETAN ORIGIN"
+    },
+    {
+      "value": "TGO",
+      "text": "TOGO"
+    },
+    {
+      "value": "TKL",
+      "text": "TOKELAU"
+    },
+    {
+      "value": "TON",
+      "text": "TONGA"
+    },
+    {
+      "value": "TTO",
+      "text": "TRINIDAD AND TOBAGO"
+    },
+    {
+      "value": "TUN",
+      "text": "TUNISIA"
+    },
+    {
+      "value": "TUR",
+      "text": "TURKEY"
+    },
+    {
+      "value": "TKM",
+      "text": "TURKMENISTAN"
+    },
+    {
+      "value": "TCA",
+      "text": "TURKS AND CAICOS ISLANDS"
+    },
+    {
+      "value": "TUV",
+      "text": "TUVALU"
+    },
+    {
+      "value": "UGA",
+      "text": "UGANDA"
+    },
+    {
+      "value": "GBD",
+      "text": "UK BRITISH DEPENDENT TERRITORIES CITIZEN"
+    },
+    {
+      "value": "GBO",
+      "text": "UK BRITISH OVERSEAS CITIZEN"
+    },
+    {
+      "value": "GBN",
+      "text": "UK BRITISH OVERSEAS NATIONAL"
+    },
+    {
+      "value": "GBP",
+      "text": "UK BRITISH PROTECTED PERSON"
+    },
+    {
+      "value": "GBS",
+      "text": "UK BRITISH SUBJECT"
+    },
+    {
+      "value": "UKR",
+      "text": "UKRAINE"
+    },
+    {
+      "value": "ARE",
+      "text": "UNITED ARAB EMIRATES"
+    },
+    {
+      "value": "GBR",
+      "text": "UNITED KINGDOM"
+    },
+    {
+      "value": "UNO",
+      "text": "UNITED NATIONS ORGANIZATION"
+    },
+    {
+      "value": "UNA",
+      "text": "UNITED NATIONS SPECIALIZED AGENCY"
+    },
+    {
+      "value": "UMI",
+      "text": "UNITED STATES MINOR OUTLYING ISLANDS"
+    },
+    {
+      "value": "USA",
+      "text": "UNITED STATES OF AMERICA"
+    },
+    {
+      "value": "URY",
+      "text": "URUGUAY"
+    },
+    {
+      "value": "UZB",
+      "text": "UZBEKISTAN"
+    },
+    {
+      "value": "VUT",
+      "text": "VANUATU (NEW HEBRIDES)"
+    },
+    {
+      "value": "VEN",
+      "text": "VENEZUELA"
+    },
+    {
+      "value": "VNM",
+      "text": "VIETNAM"
+    },
+    {
+      "value": "VGB",
+      "text": "VIRGIN ISLANDS (BRITISH)"
+    },
+    {
+      "value": "VIR",
+      "text": "VIRGIN ISLANDS (US)"
+    },
+    {
+      "value": "WLF",
+      "text": "WALLIS AND FUTUNA ISLANDS"
+    },
+    {
+      "value": "ESH",
+      "text": "WESTERN SAHARA"
+    },
+    {
+      "value": "YEM",
+      "text": "YEMEN"
+    },
+    {
+      "value": "YUG",
+      "text": "YUGOSLAVIA"
+    },
+    {
+      "value": "ZMB",
+      "text": "ZAMBIA"
+    },
+    {
+      "value": "ZWE",
+      "text": "ZIMBABWE"
+    }
+  ],
+  "applicant_purpovisit": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "18",
+      "text": "Accompanying Parents"
+    },
+    {
+      "value": "9",
+      "text": "Accompanying Patient"
+    },
+    {
+      "value": "10",
+      "text": "Accompanying Patient as Doctor"
+    },
+    {
+      "value": "17",
+      "text": "Accompanying Spouse"
+    },
+    {
+      "value": "6",
+      "text": "Business"
+    },
+    {
+      "value": "12",
+      "text": "Diplomatic"
+    },
+    {
+      "value": "5",
+      "text": "Education"
+    },
+    {
+      "value": "13",
+      "text": "Employment"
+    },
+    {
+      "value": "19",
+      "text": "Internship"
+    },
+    {
+      "value": "2",
+      "text": "Joining spouse"
+    },
+    {
+      "value": "7",
+      "text": "Journalism"
+    },
+    {
+      "value": "8",
+      "text": "Medical Treatment of self"
+    },
+    {
+      "value": "1",
+      "text": "Meeting friends/relatives"
+    },
+    {
+      "value": "3",
+      "text": "Minor child(either parent is Indian)"
+    },
+    {
+      "value": "11",
+      "text": "Official"
+    },
+    {
+      "value": "15",
+      "text": "Others"
+    },
+    {
+      "value": "4",
+      "text": "Seminar/conference in India"
+    },
+    {
+      "value": "14",
+      "text": "Studies"
+    },
+    {
+      "value": "20",
+      "text": "Surrogacy"
+    },
+    {
+      "value": "16",
+      "text": "Tourism"
+    }
+  ],
+  "applicant_next_destination_country_OUT": [
+    {
+      "value": "",
+      "text": "Select"
+    },
+    {
+      "value": "AFG",
+      "text": "AFGHANISTAN"
+    },
+    {
+      "value": "ALA",
+      "text": "ALAND ISLANDS"
+    },
+    {
+      "value": "ALB",
+      "text": "ALBANIA"
+    },
+    {
+      "value": "DZA",
+      "text": "ALGERIA"
+    },
+    {
+      "value": "ASM",
+      "text": "AMERICAN SAMOA"
+    },
+    {
+      "value": "AND",
+      "text": "ANDORRA"
+    },
+    {
+      "value": "AGO",
+      "text": "ANGOLA"
+    },
+    {
+      "value": "AIA",
+      "text": "ANGUILLA"
+    },
+    {
+      "value": "ATA",
+      "text": "ANTARCTICA"
+    },
+    {
+      "value": "ATG",
+      "text": "ANTIGUA AND BARBUDA"
+    },
+    {
+      "value": "ARG",
+      "text": "ARGENTINA"
+    },
+    {
+      "value": "ARM",
+      "text": "ARMENIA"
+    },
+    {
+      "value": "ABW",
+      "text": "ARUBA"
+    },
+    {
+      "value": "AUS",
+      "text": "AUSTRALIA"
+    },
+    {
+      "value": "AUT",
+      "text": "AUSTRIA"
+    },
+    {
+      "value": "AZE",
+      "text": "AZERBAIJAN"
+    },
+    {
+      "value": "BHS",
+      "text": "BAHAMAS"
+    },
+    {
+      "value": "BHR",
+      "text": "BAHRAIN"
+    },
+    {
+      "value": "BGD",
+      "text": "BANGLADESH"
+    },
+    {
+      "value": "BRB",
+      "text": "BARBADOS"
+    },
+    {
+      "value": "BLR",
+      "text": "BELARUS"
+    },
+    {
+      "value": "BEL",
+      "text": "BELGIUM"
+    },
+    {
+      "value": "BLZ",
+      "text": "BELIZE"
+    },
+    {
+      "value": "BEN",
+      "text": "BENIN (DAHOMEY)"
+    },
+    {
+      "value": "BMU",
+      "text": "BERMUDA"
+    },
+    {
+      "value": "BTN",
+      "text": "BHUTAN"
+    },
+    {
+      "value": "BOL",
+      "text": "BOLIVIA"
+    },
+    {
+      "value": "BIH",
+      "text": "BOSNIA AND HERZEGOVINA"
+    },
+    {
+      "value": "BWA",
+      "text": "BOTSWANA"
+    },
+    {
+      "value": "BVT",
+      "text": "BOUVET ISLAND"
+    },
+    {
+      "value": "BRA",
+      "text": "BRAZIL"
+    },
+    {
+      "value": "IOT",
+      "text": "BRITISH INDIAN OCEAN TERRITORY"
+    },
+    {
+      "value": "BRN",
+      "text": "BRUNEI DARUSSALAM"
+    },
+    {
+      "value": "BGR",
+      "text": "BULGARIA"
+    },
+    {
+      "value": "BFA",
+      "text": "BURKINA FASO ( UPPER VOLTA)"
+    },
+    {
+      "value": "BDI",
+      "text": "BURUNDI"
+    },
+    {
+      "value": "KHM",
+      "text": "CAMBODIA (KAMPUCHEA)"
+    },
+    {
+      "value": "CMR",
+      "text": "CAMEROON"
+    },
+    {
+      "value": "CAN",
+      "text": "CANADA"
+    },
+    {
+      "value": "CPV",
+      "text": "CAPE VERDE ISLANDS"
+    },
+    {
+      "value": "XCC",
+      "text": "CARRIBEAN COMMUNITY"
+    },
+    {
+      "value": "CYM",
+      "text": "CAYMAN ISLANDS"
+    },
+    {
+      "value": "CAF",
+      "text": "CENTRAL AFRICAN REPUBLIC"
+    },
+    {
+      "value": "TCD",
+      "text": "CHAD"
+    },
+    {
+      "value": "CHL",
+      "text": "CHILE"
+    },
+    {
+      "value": "CHN",
+      "text": "CHINA"
+    },
+    {
+      "value": "CXR",
+      "text": "CHRISTMAS ISLANDS"
+    },
+    {
+      "value": "CCK",
+      "text": "COCOS (KEELING) ISLANDS"
+    },
+    {
+      "value": "COL",
+      "text": "COLOMBIA"
+    },
+    {
+      "value": "COM",
+      "text": "COMOROS"
+    },
+    {
+      "value": "COG",
+      "text": "CONGO"
+    },
+    {
+      "value": "COD",
+      "text": "CONGO, DEMOCRATIC REPUBLIC OF THE (ZAIRE)"
+    },
+    {
+      "value": "COK",
+      "text": "COOK ISLANDS"
+    },
+    {
+      "value": "CRI",
+      "text": "COSTA RICA"
+    },
+    {
+      "value": "CIV",
+      "text": "COTE DIVOIRE"
+    },
+    {
+      "value": "HRV",
+      "text": "CROATIA -REPUBLIC OF CROATIA"
+    },
+    {
+      "value": "CUB",
+      "text": "CUBA"
+    },
+    {
+      "value": "CYP",
+      "text": "CYPRUS"
+    },
+    {
+      "value": "CZE",
+      "text": "CZECH REPUBLIC"
+    },
+    {
+      "value": "DNK",
+      "text": "DENMARK"
+    },
+    {
+      "value": "DJI",
+      "text": "DJIBOUTI"
+    },
+    {
+      "value": "DMA",
+      "text": "DOMINICA"
+    },
+    {
+      "value": "DOM",
+      "text": "DOMINICAN REPUBLIC"
+    },
+    {
+      "value": "TLS",
+      "text": "EAST TIMOR, DEMOCRATIC REPUBLIC OF"
+    },
+    {
+      "value": "ECU",
+      "text": "ECUADOR"
+    },
+    {
+      "value": "EGY",
+      "text": "EGYPT"
+    },
+    {
+      "value": "SLV",
+      "text": "EL SALVADOR"
+    },
+    {
+      "value": "GNQ",
+      "text": "EQUITORIAL GUINEA"
+    },
+    {
+      "value": "ERI",
+      "text": "ERITREA"
+    },
+    {
+      "value": "EST",
+      "text": "ESTONIA"
+    },
+    {
+      "value": "ETH",
+      "text": "ETHIOPIA"
+    },
+    {
+      "value": "FLK",
+      "text": "FALKLAND ISLANDS (MALVINAS)"
+    },
+    {
+      "value": "FRO",
+      "text": "FAROE ISLANDS"
+    },
+    {
+      "value": "FJI",
+      "text": "FIJI"
+    },
+    {
+      "value": "FIN",
+      "text": "FINLAND"
+    },
+    {
+      "value": "FRA",
+      "text": "FRANCE"
+    },
+    {
+      "value": "FXX",
+      "text": "FRANCE METROPOLITAN"
+    },
+    {
+      "value": "GUF",
+      "text": "FRENCH GUIANA"
+    },
+    {
+      "value": "ATF",
+      "text": "FRENCH SOUTHERN TERRITORIES"
+    },
+    {
+      "value": "GAB",
+      "text": "GABON"
+    },
+    {
+      "value": "GMB",
+      "text": "GAMBIA"
+    },
+    {
+      "value": "GEO",
+      "text": "GEORGIA"
+    },
+    {
+      "value": "DEU",
+      "text": "GERMANY"
+    },
+    {
+      "value": "GHA",
+      "text": "GHANA"
+    },
+    {
+      "value": "GIB",
+      "text": "GIBRALTAR"
+    },
+    {
+      "value": "GRC",
+      "text": "GREECE"
+    },
+    {
+      "value": "GRL",
+      "text": "GREENLAND"
+    },
+    {
+      "value": "GRD",
+      "text": "GRENADA"
+    },
+    {
+      "value": "GLP",
+      "text": "GUADELOUPE"
+    },
+    {
+      "value": "GUM",
+      "text": "GUAM"
+    },
+    {
+      "value": "GTM",
+      "text": "GUATEMALA"
+    },
+    {
+      "value": "GGY",
+      "text": "GUERNSEY"
+    },
+    {
+      "value": "GIN",
+      "text": "GUINEA"
+    },
+    {
+      "value": "GNB",
+      "text": "GUINEA BISSAU"
+    },
+    {
+      "value": "GUY",
+      "text": "GUYANA"
+    },
+    {
+      "value": "HTI",
+      "text": "HAITI"
+    },
+    {
+      "value": "HMD",
+      "text": "HEARD AND MCDONALD ISLANDS"
+    },
+    {
+      "value": "VAT",
+      "text": "HOLY SEE (VATICAN CITY STATE)"
+    },
+    {
+      "value": "HND",
+      "text": "HONDURAS"
+    },
+    {
+      "value": "HKG",
+      "text": "HONG KONG"
+    },
+    {
+      "value": "HUN",
+      "text": "HUNGARY"
+    },
+    {
+      "value": "ISL",
+      "text": "ICELAND"
+    },
+    {
+      "value": "IDN",
+      "text": "INDONESIA"
+    },
+    {
+      "value": "IRN",
+      "text": "IRAN"
+    },
+    {
+      "value": "IRQ",
+      "text": "IRAQ"
+    },
+    {
+      "value": "IRL",
+      "text": "IRELAND"
+    },
+    {
+      "value": "IMN",
+      "text": "ISLE OF MAN"
+    },
+    {
+      "value": "ISR",
+      "text": "ISRAEL"
+    },
+    {
+      "value": "ITA",
+      "text": "ITALY"
+    },
+    {
+      "value": "JAM",
+      "text": "JAMAICA"
+    },
+    {
+      "value": "JPN",
+      "text": "JAPAN"
+    },
+    {
+      "value": "JEY",
+      "text": "JERSEY"
+    },
+    {
+      "value": "JOR",
+      "text": "JORDAN"
+    },
+    {
+      "value": "KAZ",
+      "text": "KAZAKHSTAN"
+    },
+    {
+      "value": "KEN",
+      "text": "KENYA"
+    },
+    {
+      "value": "SWZ",
+      "text": "KINGDOM OF ESWATINI"
+    },
+    {
+      "value": "KIR",
+      "text": "KIRIBATI"
+    },
+    {
+      "value": "PRK",
+      "text": "KOREA, DEMOCRATIC PEOPLES REPUBLIC OF"
+    },
+    {
+      "value": "KOR",
+      "text": "KOREA, REPUBLIC OF"
+    },
+    {
+      "value": "KWT",
+      "text": "KUWAIT"
+    },
+    {
+      "value": "KGZ",
+      "text": "KYRGYZSTAN"
+    },
+    {
+      "value": "LAO",
+      "text": "LAOS"
+    },
+    {
+      "value": "LVA",
+      "text": "LATVIA"
+    },
+    {
+      "value": "LBN",
+      "text": "LEBANON"
+    },
+    {
+      "value": "LSO",
+      "text": "LESOTHO"
+    },
+    {
+      "value": "LBR",
+      "text": "LIBERIA"
+    },
+    {
+      "value": "LBY",
+      "text": "LIBYA"
+    },
+    {
+      "value": "LIE",
+      "text": "LIECHTENSTEIN"
+    },
+    {
+      "value": "LTU",
+      "text": "LITHUANIA"
+    },
+    {
+      "value": "LUX",
+      "text": "LUXEMBOURG"
+    },
+    {
+      "value": "MAC",
+      "text": "MACAU"
+    },
+    {
+      "value": "MDG",
+      "text": "MADAGASCAR"
+    },
+    {
+      "value": "MWI",
+      "text": "MALAWI"
+    },
+    {
+      "value": "MYS",
+      "text": "MALAYSIA"
+    },
+    {
+      "value": "MDV",
+      "text": "MALDIVES"
+    },
+    {
+      "value": "MLI",
+      "text": "MALI"
+    },
+    {
+      "value": "MLT",
+      "text": "MALTA"
+    },
+    {
+      "value": "MHL",
+      "text": "MARSHALL ISLANDS"
+    },
+    {
+      "value": "MTQ",
+      "text": "MARTINIQUE"
+    },
+    {
+      "value": "MRT",
+      "text": "MAURITANIA"
+    },
+    {
+      "value": "MUS",
+      "text": "MAURITIUS"
+    },
+    {
+      "value": "MYT",
+      "text": "MAYOTTE"
+    },
+    {
+      "value": "MEX",
+      "text": "MEXICO"
+    },
+    {
+      "value": "FSM",
+      "text": "MICRONESIA, FEDERATED STATES OF"
+    },
+    {
+      "value": "MDA",
+      "text": "MOLDOVA, REPUBLIC OF"
+    },
+    {
+      "value": "MCO",
+      "text": "MONACO"
+    },
+    {
+      "value": "MNG",
+      "text": "MONGOLIA"
+    },
+    {
+      "value": "MNE",
+      "text": "MONTENEGRO"
+    },
+    {
+      "value": "MSR",
+      "text": "MONTSERRAT"
+    },
+    {
+      "value": "MAR",
+      "text": "MOROCCO"
+    },
+    {
+      "value": "MOZ",
+      "text": "MOZAMBIQUE"
+    },
+    {
+      "value": "MMR",
+      "text": "MYANMAR (BURMA)"
+    },
+    {
+      "value": "NAM",
+      "text": "NAMIBIA"
+    },
+    {
+      "value": "NRU",
+      "text": "NAURU"
+    },
+    {
+      "value": "NPL",
+      "text": "NEPAL"
+    },
+    {
+      "value": "NLD",
+      "text": "NETHERLANDS"
+    },
+    {
+      "value": "ANT",
+      "text": "NETHERLANDS ANTILLES"
+    },
+    {
+      "value": "NTZ",
+      "text": "NEUTRAL ZONE"
+    },
+    {
+      "value": "NCL",
+      "text": "NEW CALEDONIA"
+    },
+    {
+      "value": "NZL",
+      "text": "NEW ZEALAND"
+    },
+    {
+      "value": "NIC",
+      "text": "NICARAGUA"
+    },
+    {
+      "value": "NER",
+      "text": "NIGER"
+    },
+    {
+      "value": "NGA",
+      "text": "NIGERIA"
+    },
+    {
+      "value": "NIU",
+      "text": "NIUE"
+    },
+    {
+      "value": "NFK",
+      "text": "NORFOLK ISLAND"
+    },
+    {
+      "value": "MNP",
+      "text": "NORTHERN MARIANA ISLANDS"
+    },
+    {
+      "value": "NOR",
+      "text": "NORWAY"
+    },
+    {
+      "value": "OMN",
+      "text": "OMAN"
+    },
+    {
+      "value": "PAK",
+      "text": "PAKISTAN"
+    },
+    {
+      "value": "PLW",
+      "text": "PALAU"
+    },
+    {
+      "value": "PSE",
+      "text": "PALESTINE"
+    },
+    {
+      "value": "PAN",
+      "text": "PANAMA"
+    },
+    {
+      "value": "PNG",
+      "text": "PAPUA NEW GUINEA"
+    },
+    {
+      "value": "PRY",
+      "text": "PARAGUAY"
+    },
+    {
+      "value": "XXX",
+      "text": "PERSON OF UNSPECIFIED NATIONALITY"
+    },
+    {
+      "value": "PER",
+      "text": "PERU"
+    },
+    {
+      "value": "PHL",
+      "text": "PHILIPPINES"
+    },
+    {
+      "value": "PCN",
+      "text": "PITCAIRN"
+    },
+    {
+      "value": "POL",
+      "text": "POLAND"
+    },
+    {
+      "value": "PRT",
+      "text": "PORTUGAL"
+    },
+    {
+      "value": "PRI",
+      "text": "PUERTO RICO"
+    },
+    {
+      "value": "QAT",
+      "text": "QATAR"
+    },
+    {
+      "value": "XXB",
+      "text": "REFUGEE"
+    },
+    {
+      "value": "XXC",
+      "text": "REFUGEE (NON-CONVENTIONAL) OTHER THAN XXB"
+    },
+    {
+      "value": "MKD",
+      "text": "REPUBLIC OF NORTH MACEDONIA"
+    },
+    {
+      "value": "UNK",
+      "text": "RESIDENT OF KOSOVO (UNMIK)"
+    },
+    {
+      "value": "REU",
+      "text": "REUNION ISLANDS"
+    },
+    {
+      "value": "ROU",
+      "text": "ROMANIA"
+    },
+    {
+      "value": "RUS",
+      "text": "RUSSIAN FEDERATION"
+    },
+    {
+      "value": "RWA",
+      "text": "RWANDA"
+    },
+    {
+      "value": "BLM",
+      "text": "SAINT BARTHELEMY"
+    },
+    {
+      "value": "SHN",
+      "text": "SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+    },
+    {
+      "value": "KNA",
+      "text": "SAINT KITTS AND NEVIS"
+    },
+    {
+      "value": "LCA",
+      "text": "SAINT LUCIA"
+    },
+    {
+      "value": "SPM",
+      "text": "SAINT PIERRE AND MIQUELON"
+    },
+    {
+      "value": "VCT",
+      "text": "SAINT VINCENT AND THE GRENADINES"
+    },
+    {
+      "value": "WSM",
+      "text": "SAMOA"
+    },
+    {
+      "value": "SMR",
+      "text": "SAN MARINO"
+    },
+    {
+      "value": "STP",
+      "text": "SAO TOME AND PRINCIPE"
+    },
+    {
+      "value": "SAU",
+      "text": "SAUDI ARABIA"
+    },
+    {
+      "value": "SEN",
+      "text": "SENEGAL"
+    },
+    {
+      "value": "SRB",
+      "text": "SERBIA"
+    },
+    {
+      "value": "SYC",
+      "text": "SEYCHELLES"
+    },
+    {
+      "value": "SLE",
+      "text": "SIERRA LEONE"
+    },
+    {
+      "value": "SGP",
+      "text": "SINGAPORE"
+    },
+    {
+      "value": "SVK",
+      "text": "SLOVAK REPUBLIC"
+    },
+    {
+      "value": "SVN",
+      "text": "SLOVENIA"
+    },
+    {
+      "value": "SLB",
+      "text": "SOLOMON ISLANDS"
+    },
+    {
+      "value": "SOM",
+      "text": "SOMALIA"
+    },
+    {
+      "value": "ZAF",
+      "text": "SOUTH AFRICA"
+    },
+    {
+      "value": "SGS",
+      "text": "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS"
+    },
+    {
+      "value": "SSD",
+      "text": "SOUTH SUDAN"
+    },
+    {
+      "value": "XOM",
+      "text": "SOVEREIGN MILITARY ORDER OF MALTA"
+    },
+    {
+      "value": "ESP",
+      "text": "SPAIN"
+    },
+    {
+      "value": "LKA",
+      "text": "SRI LANKA"
+    },
+    {
+      "value": "XXA",
+      "text": "STATELESS PERSON"
+    },
+    {
+      "value": "SDN",
+      "text": "SUDAN"
+    },
+    {
+      "value": "SUR",
+      "text": "SURINAME"
+    },
+    {
+      "value": "SJM",
+      "text": "SVALBARD AND JAN MAYEN ISLANDS"
+    },
+    {
+      "value": "SWE",
+      "text": "SWEDEN"
+    },
+    {
+      "value": "CHE",
+      "text": "SWITZERLAND"
+    },
+    {
+      "value": "SYR",
+      "text": "SYRIA"
+    },
+    {
+      "value": "TWN",
+      "text": "TAIWAN"
+    },
+    {
+      "value": "TJK",
+      "text": "TAJIKISTAN"
+    },
+    {
+      "value": "TZA",
+      "text": "TANZANIA"
+    },
+    {
+      "value": "THA",
+      "text": "THAILAND"
+    },
+    {
+      "value": "TBT",
+      "text": "TIBETAN ORIGIN"
+    },
+    {
+      "value": "TGO",
+      "text": "TOGO"
+    },
+    {
+      "value": "TKL",
+      "text": "TOKELAU"
+    },
+    {
+      "value": "TON",
+      "text": "TONGA"
+    },
+    {
+      "value": "TTO",
+      "text": "TRINIDAD AND TOBAGO"
+    },
+    {
+      "value": "TUN",
+      "text": "TUNISIA"
+    },
+    {
+      "value": "TUR",
+      "text": "TURKEY"
+    },
+    {
+      "value": "TKM",
+      "text": "TURKMENISTAN"
+    },
+    {
+      "value": "TCA",
+      "text": "TURKS AND CAICOS ISLANDS"
+    },
+    {
+      "value": "TUV",
+      "text": "TUVALU"
+    },
+    {
+      "value": "UGA",
+      "text": "UGANDA"
+    },
+    {
+      "value": "GBD",
+      "text": "UK BRITISH DEPENDENT TERRITORIES CITIZEN"
+    },
+    {
+      "value": "GBO",
+      "text": "UK BRITISH OVERSEAS CITIZEN"
+    },
+    {
+      "value": "GBN",
+      "text": "UK BRITISH OVERSEAS NATIONAL"
+    },
+    {
+      "value": "GBP",
+      "text": "UK BRITISH PROTECTED PERSON"
+    },
+    {
+      "value": "GBS",
+      "text": "UK BRITISH SUBJECT"
+    },
+    {
+      "value": "UKR",
+      "text": "UKRAINE"
+    },
+    {
+      "value": "ARE",
+      "text": "UNITED ARAB EMIRATES"
+    },
+    {
+      "value": "GBR",
+      "text": "UNITED KINGDOM"
+    },
+    {
+      "value": "UNO",
+      "text": "UNITED NATIONS ORGANIZATION"
+    },
+    {
+      "value": "UNA",
+      "text": "UNITED NATIONS SPECIALIZED AGENCY"
+    },
+    {
+      "value": "UMI",
+      "text": "UNITED STATES MINOR OUTLYING ISLANDS"
+    },
+    {
+      "value": "USA",
+      "text": "UNITED STATES OF AMERICA"
+    },
+    {
+      "value": "URY",
+      "text": "URUGUAY"
+    },
+    {
+      "value": "UZB",
+      "text": "UZBEKISTAN"
+    },
+    {
+      "value": "VUT",
+      "text": "VANUATU (NEW HEBRIDES)"
+    },
+    {
+      "value": "VEN",
+      "text": "VENEZUELA"
+    },
+    {
+      "value": "VNM",
+      "text": "VIETNAM"
+    },
+    {
+      "value": "VGB",
+      "text": "VIRGIN ISLANDS (BRITISH)"
+    },
+    {
+      "value": "VIR",
+      "text": "VIRGIN ISLANDS (US)"
+    },
+    {
+      "value": "WLF",
+      "text": "WALLIS AND FUTUNA ISLANDS"
+    },
+    {
+      "value": "ESH",
+      "text": "WESTERN SAHARA"
+    },
+    {
+      "value": "YEM",
+      "text": "YEMEN"
+    },
+    {
+      "value": "YUG",
+      "text": "YUGOSLAVIA"
+    },
+    {
+      "value": "ZMB",
+      "text": "ZAMBIA"
+    },
+    {
+      "value": "ZWE",
+      "text": "ZIMBABWE"
+    }
+  ]
+}
